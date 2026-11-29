@@ -20,19 +20,6 @@ Minha formação foi toda na UFSC, dentro do Grupo de Astrofísica.
 
 Minha trajetória inclui pesquisa com estrelas e discos em torno de anãs brancas, além de dedicação integral ao ensino e à divulgação científica.
 
-
-
 ---
 
-# Ciência & Fé
-
-O Universo é maravilhoso e nada como a ciência nos revela isso com mais clareza. Ao mesmo tempo, este sentimento de encantamento nos leva a reflexões que apenas a fé é capaz de responder. É dessa forma que as duas se harmonizam na minha vida e na de tantas pessoas para quem a ciência e a fé são complementares.
-
-## Para saber um pouco mais
-
-- [Meu blog pessoal](https://alexandrezabot.blogspot.com/?m=1) com textos e vídeos sobre Ciência & Fé
-- [Meu canal do YouTube](https://www.youtube.com/@luzdomundo541) com vídeos sobre Ciência e também sobre Fé
-
----
-
-{{< figura src="/images/ciencia-fe/papa.jpg" alt="Com o papa Bento XVI" caption="Com o papa Bento XVI (Roma, 2007), durante a Escola de Verão do Observatório Astronômico do Vaticano." >}}
+A fé ocupa na minha vida um lugar tão central quanto a ciência, e é dela que trata o [Unum](https://unum.profzabot.com.br/), meu apostolado pessoal de Ciência & Fé. Lá publico o Boletim Unum, com textos sobre a relação entre o conhecimento científico e a doutrina católica, e mantenho também o [canal no YouTube](https://www.youtube.com/@unum.profzabot).
