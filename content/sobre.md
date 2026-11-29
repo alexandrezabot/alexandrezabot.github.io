@@ -1,25 +1,23 @@
 ---
 aliases: ["/sobre-mim/"]
 title: "Sobre mim"
-description: "Estudo e ensino astrofísica desde 2001. Desde 2018 meu trabalho se voltou também para o ensino online."
+description: "Estudo e ensino astrofísica desde 2001, e a partir de 2018 meu trabalho passou a incluir o ensino online."
 url: "/sobre"
 ---
 
-Sempre fui apaixonado pela ciência e acredito que ela se harmoniza com a busca pela verdade, a beleza e a bondade. Também valorizo profundamente a fé e a família: sou casado há mais de 20 anos com a Cristiane e temos 8 filhos.
+Sempre fui apaixonado pela ciência e acredito que ela se harmoniza com a busca pela unidade, pela verdade e pela bondade. Também valorizo profundamente a fé e a família. Sou casado há mais de 20 anos com a Cristiane e temos 8 filhos.
 
-![Minha família, 2024](/images/sobre/familia.jpg)
+É da fé que trato no [Unum](https://unum.profzabot.com.br/), meu apostolado pessoal de Ciência & Fé. Lá publico o Boletim Unum, com textos sobre a relação entre o conhecimento científico e a doutrina católica, e mantenho também um [canal no YouTube](https://www.youtube.com/@unum.profzabot).
 
 ## Formação & Carreira
 
-Minha formação foi toda na UFSC, dentro do Grupo de Astrofísica.
+Fiz toda a minha formação no Grupo de Astrofísica da UFSC.
 
-- **2001 - 2004** - Graduação. Bacharelado em Física, UFSC.
-- **2005 - 2006** - Mestrado. Condições Físicas no Disco de Acréscimo de V2051 Ophiuchi. UFSC.
-- **2006 - 2011** - Doutorado. Discos de Poeira em Torno de Anãs Brancas. UFSC
-- **Professor universitário desde 2010**, atualmente na UFSC (Joinville).
+- **2001-2004.** Bacharelado em Física.
+- **2005-2006.** Mestrado, com a dissertação *Condições Físicas no Disco de Acréscimo de V2051 Ophiuchi*.
+- **2006-2011.** Doutorado, com a tese *Discos de Poeira em Torno de Anãs Brancas*.
+- **Desde 2010.** Professor universitário, hoje na UFSC, em Joinville.
 
-Minha trajetória inclui pesquisa com estrelas e discos em torno de anãs brancas, além de dedicação integral ao ensino e à divulgação científica.
+Além da pesquisa, minha carreira sempre teve dedicação integral ao ensino e à divulgação científica.
 
----
-
-A fé ocupa na minha vida um lugar tão central quanto a ciência, e é dela que trata o [Unum](https://unum.profzabot.com.br/), meu apostolado pessoal de Ciência & Fé. Lá publico o Boletim Unum, com textos sobre a relação entre o conhecimento científico e a doutrina católica, e mantenho também o [canal no YouTube](https://www.youtube.com/@unum.profzabot).
+![Minha família, 2024](/images/sobre/familia.jpg)
