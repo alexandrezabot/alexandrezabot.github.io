@@ -17,19 +17,12 @@
 
   <div id="conteudo" hidden>
     <div class="audios-filtro">
-      <input type="search" id="busca" placeholder="Buscar em títulos, tags e notas" aria-label="Buscar áudios">
+      <input type="search" id="busca" placeholder="Buscar em títulos e notas" aria-label="Buscar áudios">
       <div class="chips" id="cats"></div>
-      <div class="chips" id="tags"></div>
       <p class="audios-conta" id="conta"></p>
     </div>
 
     <ol class="audios-lista" id="lista"></ol>
-
-    <details class="audios-feeds">
-      <summary>Feeds para o AntennaPod</summary>
-      <p>Toque em <em>assinar</em> no celular com o AntennaPod instalado, ou copie o endereço e cole em Adicionar podcast &gt; Endereço RSS. Assine os feeds de categoria ou o geral, não os dois, senão cada episódio aparece duas vezes.</p>
-      <ul id="feeds"></ul>
-    </details>
   </div>
 </div>
 
@@ -80,12 +73,11 @@
     if (v) { ls.set(CH, v); chave = v; carrega(); }
   });
 
-  // ---------- estado dos filtros (fica na URL: ?c=teologia&t=penrose&q=...) ----------
+  // ---------- estado dos filtros (fica na URL: ?c=teologia&q=...) ----------
   const qs = new URLSearchParams(location.search);
   let cat = qs.get("c") || "";
-  let tagsSel = new Set((qs.get("t") || "").split(",").filter(Boolean));
   $("busca").value = qs.get("q") || "";
-  let dados = null, todasTags = [], mostraTodasTags = false;
+  let dados = null;
 
   async function carrega() {
     if (!chave) { $("sem-chave").hidden = false; return; }
@@ -100,10 +92,6 @@
     }
     $("sem-chave").hidden = true;
     $("conteudo").hidden = false;
-    const conta = {};
-    dados.audios.forEach(a => (a.tags || []).forEach(t => conta[t] = (conta[t] || 0) + 1));
-    todasTags = Object.entries(conta).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-    feeds();
     aplica();
   }
 
@@ -112,8 +100,8 @@
     const cats = $("cats"); cats.replaceChildren();
     const porCat = {};
     dados.audios.forEach(a => porCat[a.categoria] = (porCat[a.categoria] || 0) + 1);
-    const btn = (rot, n, ativo, fn, extra) => {
-      const b = el("button", "chip" + (ativo ? " ativo" : "") + (extra || ""), rot);
+    const btn = (rot, n, ativo, fn) => {
+      const b = el("button", "chip" + (ativo ? " ativo" : ""), rot);
       b.type = "button";
       if (n != null) b.append(el("span", "chip-conta", String(n)));
       b.addEventListener("click", fn);
@@ -123,25 +111,14 @@
     Object.entries(dados.categorias).forEach(([k, nome]) => {
       if (porCat[k]) cats.append(btn(nome, porCat[k], cat === k, () => { cat = (cat === k ? "" : k); aplica(); }));
     });
-
-    const tg = $("tags"); tg.replaceChildren();
-    const LIM = 15;
-    const lista = mostraTodasTags ? todasTags : todasTags.filter(([t], i) => i < LIM || tagsSel.has(t));
-    lista.forEach(([t, n]) => tg.append(btn("#" + t, n, tagsSel.has(t), () => alterna(t), " chip-tag")));
-    if (todasTags.length > LIM) {
-      tg.append(btn(mostraTodasTags ? "menos" : `+${todasTags.length - LIM} tags`, null, false,
-        () => { mostraTodasTags = !mostraTodasTags; chips(); }, " chip-mais"));
-    }
   }
-  function alterna(t) { tagsSel.has(t) ? tagsSel.delete(t) : tagsSel.add(t); aplica(); }
 
   // ---------- lista ----------
   function aplica() {
     const q = norm($("busca").value).trim().split(/\s+/).filter(Boolean);
     const vis = dados.audios.filter(a => {
       if (cat && a.categoria !== cat) return false;
-      for (const t of tagsSel) if (!(a.tags || []).includes(t)) return false;
-      const txt = norm([a.titulo, a.notas, (a.tags || []).join(" "), dados.categorias[a.categoria]].join(" "));
+      const txt = norm([a.titulo, a.notas, dados.categorias[a.categoria]].join(" "));
       return q.every(p => txt.includes(p));
     });
     chips();
@@ -152,7 +129,6 @@
 
     const u = new URLSearchParams();
     if (cat) u.set("c", cat);
-    if (tagsSel.size) u.set("t", [...tagsSel].join(","));
     if ($("busca").value.trim()) u.set("q", $("busca").value.trim());
     history.replaceState(null, "", location.pathname + (u.toString() ? "?" + u : ""));
   }
@@ -171,39 +147,9 @@
     if (ls.get("audios-fim-" + a.id)) meta += " · ouvido";
     else if (pos > 30) meta += ` · parou em ${hms(pos)}`;
     corpo.append(el("div", "post-meta audio-meta", meta));
-    if (a.tags && a.tags.length) {
-      const c = el("div", "chips");
-      a.tags.forEach(t => {
-        const b = el("button", "chip chip-tag" + (tagsSel.has(t) ? " ativo" : ""), "#" + t);
-        b.type = "button";
-        b.addEventListener("click", () => { alterna(t); raiz.scrollIntoView({behavior: "smooth"}); });
-        c.append(b);
-      });
-      corpo.append(c);
-    }
     if (a.notas) corpo.append(el("p", "audio-notas", a.notas));
     li.append(play, corpo);
     return li;
-  }
-
-  function feeds() {
-    const ul = $("feeds"); ul.replaceChildren();
-    const nomes = {...dados.categorias, todos: "Todos os áudios"};
-    Object.entries(dados.feeds).forEach(([k, url]) => {
-      const li = el("li");
-      li.append(el("span", "feed-nome", nomes[k] || k), " ");
-      const ass = el("a", null, "assinar");
-      ass.href = "https://antennapod.org/deeplink/subscribe/?url=" + encodeURIComponent(url);
-      const cp = el("button", "chip", "copiar");
-      cp.type = "button";
-      cp.addEventListener("click", async () => {
-        try { await navigator.clipboard.writeText(url); cp.textContent = "copiado"; }
-        catch (e) { prompt("Copie o endereço:", url); }
-        setTimeout(() => cp.textContent = "copiar", 1500);
-      });
-      li.append(ass, " ", cp);
-      ul.append(li);
-    });
   }
 
   // ---------- player ----------
