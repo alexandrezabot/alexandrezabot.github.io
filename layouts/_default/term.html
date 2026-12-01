@@ -14,7 +14,7 @@
         <div class="post-card-title">{{ .Title }}</div>
       </a>
       <div class="post-meta">{{ .Date | time.Format ":date_long" }}</div>
-      <p>{{ .Params.description }}</p>
+      <p>{{ partial "resumo.html" . }}</p>
       <div class="chips">
         {{ range .GetTerms "temas" }}
           <a class="chip" href="{{ .RelPermalink }}">{{ .Title }}</a>
