@@ -11,7 +11,7 @@ buildFuture = true
 
 [params]
   description = "Doutor em Astrofísica · Professor da UFSC"
-  ogImage = "/images/sobre/eu-2026.jpg"
+  ogImage = "/images/og/og-profzabot.png"
   author = "Prof. Alexandre Zabot"
   ga_id = "G-YY0YJ7HRDS"
 

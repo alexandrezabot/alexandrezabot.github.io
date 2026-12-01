@@ -10,8 +10,10 @@
   {{ end }}
   {{ $description := cond .IsPage (partial "resumo.html" .) .Description | default .Site.Params.description }}
   {{ $image := .Site.Params.ogImage | absURL }}
+  {{ $imgW := 1200 }}{{ $imgH := 630 }}{{ $imgT := "image/png" }}
   {{ with .Resources.GetMatch "capa.*" }}
-    {{ $image = (.Fit "1200x630 webp q85").Permalink }}
+    {{ $c := .Fit "1200x630 webp q85" }}
+    {{ $image = $c.Permalink }}{{ $imgW = $c.Width }}{{ $imgH = $c.Height }}{{ $imgT = $c.MediaType.Type }}
   {{ end }}
 
   <title>{{ $title }}</title>
@@ -26,6 +28,9 @@
   <meta property="og:description" content="{{ $description }}">
   <meta property="og:url" content="{{ .Permalink }}">
   <meta property="og:image" content="{{ $image }}">
+  <meta property="og:image:width" content="{{ $imgW }}">
+  <meta property="og:image:height" content="{{ $imgH }}">
+  <meta property="og:image:type" content="{{ $imgT }}">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="{{ .Site.Title }}">
 
