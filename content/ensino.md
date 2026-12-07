@@ -45,4 +45,3 @@ Meu trabalho de ensino se organiza hoje em dois caminhos paralelos:
 
 - [Página do Projeto Astrofísica para Todos, na UFSC](https://astrofisica.ufsc.br/)
 - [Canal no YouTube](https://www.youtube.com/@AstrofísicaparaTodos)
-- [Perfil no Instagram](https://www.instagram.com/prof.zabot/)

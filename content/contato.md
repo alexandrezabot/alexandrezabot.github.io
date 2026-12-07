@@ -6,7 +6,6 @@ url: "/contato"
 
 **Email:** [astrofisica.ufsc@gmail.com](mailto:astrofisica.ufsc@gmail.com)
 
-**Instagram:** [@prof.zabot](https://www.instagram.com/prof.zabot)
 
 **WhatsApp:** [(47) 3204-7484](https://wa.me/554732047484)
 
