@@ -1,0 +1,36 @@
+{{- /* Lista estática dos eclipses visíveis do Brasil, lida de resumo_brasil.json no bundle da página.
+       Fica no HTML da página (fora do iframe), para buscadores e IAs. Gerada por calculo/resumo_brasil.py. */ -}}
+{{- with .Page.Resources.Get "resumo_brasil.json" -}}
+{{- $d := . | transform.Unmarshal -}}
+<style>
+.eclipses-lista h3{margin:1.6rem 0 .3rem}
+.eclipses-lista details{margin:.3rem 0 1rem}
+.eclipses-lista summary{cursor:pointer}
+.eclipse-tabela{overflow-x:auto}
+.eclipse-cidades{border-collapse:collapse;font-size:.88rem;margin:.5rem 0}
+.eclipse-cidades th,.eclipse-cidades td{padding:.2rem .7rem .2rem 0;text-align:left;vertical-align:top}
+.eclipse-cidades th{font-weight:600}
+.eclipse-cidades td:nth-child(n+3){white-space:nowrap}
+</style>
+<div class="eclipses-lista">
+{{- range $d.eclipses }}
+<section class="eclipse-item" id="eclipse-{{ .iso }}">
+  <h3>{{ .data }} · {{ .nome }}</h3>
+  <p>{{ .brasil }}{{ if not .sol }} Máximo às {{ .maximo }}.{{ end }}</p>
+  <details>
+    <summary>Como se vê e horários em cada cidade</summary>
+    <div class="eclipse-tabela"><table class="eclipse-cidades">
+      <thead><tr><th>Cidade</th><th>Como se vê</th>{{ range .colunas }}<th>{{ . }}</th>{{ end }}</tr></thead>
+      <tbody>
+      {{- range .cidades }}
+        <tr><td>{{ .c }}</td><td>{{ .como }}</td><td>{{ .ini }}</td><td>{{ .mx }}</td><td>{{ .fim }}</td></tr>
+      {{- end }}
+      </tbody>
+    </table></div>
+  </details>
+</section>
+{{- end }}
+</div>
+{{- else -}}
+{{- warnf "eclipses-brasil: resumo_brasil.json não encontrado em %s" .Page.File.Dir -}}
+{{- end -}}

@@ -1,0 +1,6805 @@
+{
+"eclipses": [
+{
+"data": "6 de fevereiro de 2027, sábado",
+"iso": "2027-02-06",
+"nome": "Eclipse anular do Sol",
+"brasil": "Visível em 49 das 50 cidades, em todo o país. Parcial, de menos de 1% a 85% do Sol coberto.",
+"maximo": "varia com a cidade",
+"sol": true,
+"colunas": [
+"Início",
+"Máximo",
+"Fim"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "parcial, 26% coberto",
+"ini": "12:45",
+"mx": "14:12",
+"fim": "15:28"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "parcial, 1% coberto",
+"ini": "12:29",
+"mx": "12:59",
+"fim": "13:27"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "parcial, menos de 1% coberto",
+"ini": "10:26",
+"mx": "10:48",
+"fim": "11:10"
+},
+{
+"c": "Macapá (AP)",
+"como": "parcial, 18% coberto",
+"ini": "12:51",
+"mx": "14:11",
+"fim": "15:22"
+},
+{
+"c": "Manaus (AM)",
+"como": "parcial, 8% coberto",
+"ini": "11:38",
+"mx": "12:45",
+"fim": "13:47"
+},
+{
+"c": "Marabá (PA)",
+"como": "parcial, 33% coberto",
+"ini": "12:28",
+"mx": "14:03",
+"fim": "15:24"
+},
+{
+"c": "Palmas (TO)",
+"como": "parcial, 44% coberto",
+"ini": "12:10",
+"mx": "13:52",
+"fim": "15:20"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "parcial, 10% coberto",
+"ini": "11:02",
+"mx": "12:19",
+"fim": "13:30"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "parcial, 7% coberto",
+"ini": "09:53",
+"mx": "11:01",
+"fim": "12:08"
+},
+{
+"c": "Santarém (PA)",
+"como": "parcial, 16% coberto",
+"ini": "12:39",
+"mx": "13:59",
+"fim": "15:10"
+},
+{
+"c": "Aracaju (SE)",
+"como": "parcial, 73% coberto",
+"ini": "12:26",
+"mx": "14:08",
+"fim": "15:34"
+},
+{
+"c": "Barreiras (BA)",
+"como": "parcial, 57% coberto",
+"ini": "12:08",
+"mx": "13:53",
+"fim": "15:23"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "parcial, 66% coberto",
+"ini": "13:53",
+"mx": "15:28",
+"fim": "16:47"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "parcial, 53% coberto",
+"ini": "12:46",
+"mx": "14:21",
+"fim": "15:42"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "parcial, 37% coberto",
+"ini": "12:29",
+"mx": "14:05",
+"fim": "15:27"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "parcial, 69% coberto",
+"ini": "12:41",
+"mx": "14:19",
+"fim": "15:42"
+},
+{
+"c": "Maceió (AL)",
+"como": "parcial, 73% coberto",
+"ini": "12:32",
+"mx": "14:12",
+"fim": "15:37"
+},
+{
+"c": "Natal (RN)",
+"como": "parcial, 65% coberto",
+"ini": "12:44",
+"mx": "14:21",
+"fim": "15:43"
+},
+{
+"c": "Petrolina (PE)",
+"como": "parcial, 61% coberto",
+"ini": "12:25",
+"mx": "14:07",
+"fim": "15:33"
+},
+{
+"c": "Recife (PE)",
+"como": "parcial, 71% coberto",
+"ini": "12:38",
+"mx": "14:17",
+"fim": "15:40"
+},
+{
+"c": "Salvador (BA)",
+"como": "parcial, 74% coberto",
+"ini": "12:17",
+"mx": "14:01",
+"fim": "15:30"
+},
+{
+"c": "São Luís (MA)",
+"como": "parcial, 37% coberto",
+"ini": "12:44",
+"mx": "14:16",
+"fim": "15:36"
+},
+{
+"c": "Teresina (PI)",
+"como": "parcial, 46% coberto",
+"ini": "12:36",
+"mx": "14:13",
+"fim": "15:36"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "parcial, 73% coberto",
+"ini": "12:07",
+"mx": "13:53",
+"fim": "15:24"
+},
+{
+"c": "Brasília (DF)",
+"como": "parcial, 58% coberto",
+"ini": "11:51",
+"mx": "13:39",
+"fim": "15:13"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "parcial, 53% coberto",
+"ini": "10:23",
+"mx": "12:12",
+"fim": "13:51"
+},
+{
+"c": "Corumbá (MS)",
+"como": "parcial, 43% coberto",
+"ini": "10:22",
+"mx": "12:08",
+"fim": "13:46"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "parcial, 38% coberto",
+"ini": "10:37",
+"mx": "12:22",
+"fim": "13:55"
+},
+{
+"c": "Goiânia (GO)",
+"como": "parcial, 56% coberto",
+"ini": "11:45",
+"mx": "13:34",
+"fim": "15:09"
+},
+{
+"c": "Sinop (MT)",
+"como": "parcial, 31% coberto",
+"ini": "10:53",
+"mx": "12:33",
+"fim": "14:02"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "parcial, 76% coberto",
+"ini": "11:47",
+"mx": "13:36",
+"fim": "15:11"
+},
+{
+"c": "Campinas (SP)",
+"como": "parcial, 76% coberto",
+"ini": "11:32",
+"mx": "13:22",
+"fim": "15:00"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "parcial, 69% coberto",
+"ini": "11:56",
+"mx": "13:44",
+"fim": "15:17"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "parcial, 64% coberto",
+"ini": "11:25",
+"mx": "13:15",
+"fim": "14:55"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "parcial, 70% coberto",
+"ini": "11:35",
+"mx": "13:25",
+"fim": "15:03"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "parcial, 84% coberto",
+"ini": "11:41",
+"mx": "13:30",
+"fim": "15:05"
+},
+{
+"c": "São Paulo (SP)",
+"como": "parcial, 78% coberto",
+"ini": "11:31",
+"mx": "13:22",
+"fim": "14:59"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "parcial, 64% coberto",
+"ini": "11:40",
+"mx": "13:30",
+"fim": "15:06"
+},
+{
+"c": "Vitória (ES)",
+"como": "parcial, 85% coberto",
+"ini": "11:54",
+"mx": "13:41",
+"fim": "15:14"
+},
+{
+"c": "Chapecó (SC)",
+"como": "parcial, 73% coberto",
+"ini": "11:10",
+"mx": "13:00",
+"fim": "14:42"
+},
+{
+"c": "Curitiba (PR)",
+"como": "parcial, 76% coberto",
+"ini": "11:21",
+"mx": "13:12",
+"fim": "14:52"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "parcial, 83% coberto",
+"ini": "11:18",
+"mx": "13:08",
+"fim": "14:48"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "parcial, 65% coberto",
+"ini": "11:09",
+"mx": "13:00",
+"fim": "14:42"
+},
+{
+"c": "Joinville (SC)",
+"como": "parcial, 79% coberto",
+"ini": "11:20",
+"mx": "13:10",
+"fim": "14:50"
+},
+{
+"c": "Londrina (PR)",
+"como": "parcial, 67% coberto",
+"ini": "11:22",
+"mx": "13:13",
+"fim": "14:53"
+},
+{
+"c": "Pelotas (RS)",
+"como": "parcial, 85% coberto",
+"ini": "11:02",
+"mx": "12:51",
+"fim": "14:33"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "parcial, 83% coberto",
+"ini": "11:08",
+"mx": "12:57",
+"fim": "14:38"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "parcial, 77% coberto",
+"ini": "11:03",
+"mx": "12:52",
+"fim": "14:35"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "parcial, 71% coberto",
+"ini": "10:56",
+"mx": "12:44",
+"fim": "14:28"
+}
+]
+},
+{
+"data": "20 de fevereiro de 2027, sábado",
+"iso": "2027-02-20",
+"nome": "Eclipse penumbral da Lua",
+"brasil": "Visível em todas as 50 cidades; em 37 delas a Lua nasce ou se põe durante o eclipse. Escurecimento leve, perceptível perto do máximo.",
+"maximo": "20:13 (Brasília)",
+"sol": false,
+"colunas": [
+"Entra na penumbra",
+"Máximo",
+"Sai da penumbra"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "a Lua nasce às 18:25, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "a Lua nasce às 18:12, com o eclipse em andamento",
+"ini": "17:13",
+"mx": "19:13",
+"fim": "21:13"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "a Lua nasce às 18:09, com o eclipse em andamento",
+"ini": "16:13",
+"mx": "18:13",
+"fim": "20:13"
+},
+{
+"c": "Macapá (AP)",
+"como": "a Lua nasce às 18:34, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Manaus (AM)",
+"como": "a Lua nasce às 18:14, com o eclipse em andamento",
+"ini": "17:13",
+"mx": "19:13",
+"fim": "21:13"
+},
+{
+"c": "Marabá (PA)",
+"como": "a Lua nasce às 18:30, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Palmas (TO)",
+"como": "a Lua nasce às 18:31, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "a Lua nasce às 18:34, com o eclipse em andamento",
+"ini": "17:13",
+"mx": "19:13",
+"fim": "21:13"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "a Lua nasce às 17:51, com o eclipse em andamento",
+"ini": "16:13",
+"mx": "18:13",
+"fim": "20:13"
+},
+{
+"c": "Santarém (PA)",
+"como": "a Lua nasce às 18:51, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "a Lua nasce às 17:55, com o eclipse em andamento",
+"ini": "16:13",
+"mx": "18:13",
+"fim": "20:13"
+},
+{
+"c": "Aracaju (SE)",
+"como": "visível do começo ao fim",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Barreiras (BA)",
+"como": "a Lua nasce às 18:18, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "visível do começo ao fim",
+"ini": "19:13",
+"mx": "21:13",
+"fim": "23:13"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "visível do começo ao fim",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "a Lua nasce às 18:23, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "visível do começo ao fim",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Maceió (AL)",
+"como": "visível do começo ao fim",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Natal (RN)",
+"como": "visível do começo ao fim",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Petrolina (PE)",
+"como": "visível do começo ao fim",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Recife (PE)",
+"como": "visível do começo ao fim",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Salvador (BA)",
+"como": "visível do começo ao fim",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "São Luís (MA)",
+"como": "visível do começo ao fim",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Teresina (PI)",
+"como": "visível do começo ao fim",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "visível do começo ao fim",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Brasília (DF)",
+"como": "a Lua nasce às 18:33, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "a Lua nasce às 18:05, com o eclipse em andamento",
+"ini": "17:13",
+"mx": "19:13",
+"fim": "21:13"
+},
+{
+"c": "Corumbá (MS)",
+"como": "a Lua nasce às 18:16, com o eclipse em andamento",
+"ini": "17:13",
+"mx": "19:13",
+"fim": "21:13"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "a Lua nasce às 18:07, com o eclipse em andamento",
+"ini": "17:13",
+"mx": "19:13",
+"fim": "21:13"
+},
+{
+"c": "Goiânia (GO)",
+"como": "a Lua nasce às 18:40, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Sinop (MT)",
+"como": "a Lua nasce às 18:02, com o eclipse em andamento",
+"ini": "17:13",
+"mx": "19:13",
+"fim": "21:13"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "a Lua nasce às 18:20, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Campinas (SP)",
+"como": "a Lua nasce às 18:36, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "a Lua nasce às 18:17, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "a Lua nasce às 18:53, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "a Lua nasce às 18:38, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "a Lua nasce às 18:20, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "São Paulo (SP)",
+"como": "a Lua nasce às 18:35, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "a Lua nasce às 18:38, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Vitória (ES)",
+"como": "visível do começo ao fim",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Chapecó (SC)",
+"como": "a Lua nasce às 19:02, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Curitiba (PR)",
+"como": "a Lua nasce às 18:47, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "a Lua nasce às 18:46, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "a Lua nasce às 19:09, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Joinville (SC)",
+"como": "a Lua nasce às 18:46, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Londrina (PR)",
+"como": "a Lua nasce às 18:53, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Pelotas (RS)",
+"como": "a Lua nasce às 19:06, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "a Lua nasce às 19:00, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "a Lua nasce às 19:10, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "a Lua nasce às 19:23, com o eclipse em andamento",
+"ini": "18:13",
+"mx": "20:13",
+"fim": "22:13"
+}
+]
+},
+{
+"data": "17 de agosto de 2027, terça-feira",
+"iso": "2027-08-17",
+"nome": "Eclipse penumbral da Lua",
+"brasil": "Visível em todas as 50 cidades; em 11 delas a Lua nasce ou se põe durante o eclipse. Escurecimento leve, difícil de notar a olho nu.",
+"maximo": "04:14 (Brasília)",
+"sol": false,
+"colunas": [
+"Entra na penumbra",
+"Máximo",
+"Sai da penumbra"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "visível do começo ao fim",
+"ini": "01:25",
+"mx": "03:14",
+"fim": "05:03"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "visível do começo ao fim",
+"ini": "00:25",
+"mx": "02:14",
+"fim": "04:03"
+},
+{
+"c": "Macapá (AP)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Manaus (AM)",
+"como": "visível do começo ao fim",
+"ini": "01:25",
+"mx": "03:14",
+"fim": "05:03"
+},
+{
+"c": "Marabá (PA)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Palmas (TO)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "visível do começo ao fim",
+"ini": "01:25",
+"mx": "03:14",
+"fim": "05:03"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "visível do começo ao fim",
+"ini": "00:25",
+"mx": "02:14",
+"fim": "04:03"
+},
+{
+"c": "Santarém (PA)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "visível do começo ao fim",
+"ini": "00:25",
+"mx": "02:14",
+"fim": "04:03"
+},
+{
+"c": "Aracaju (SE)",
+"como": "a Lua se põe às 05:41, antes do fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Barreiras (BA)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "a Lua se põe às 06:16, antes do fim",
+"ini": "03:25",
+"mx": "05:14",
+"fim": "07:03"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "a Lua se põe às 05:40, antes do fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "a Lua se põe às 05:28, antes do fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Maceió (AL)",
+"como": "a Lua se põe às 05:34, antes do fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Natal (RN)",
+"como": "a Lua se põe às 05:29, antes do fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Petrolina (PE)",
+"como": "a Lua se põe às 05:54, antes do fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Recife (PE)",
+"como": "a Lua se põe às 05:29, antes do fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Salvador (BA)",
+"como": "a Lua se põe às 05:49, antes do fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "São Luís (MA)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Teresina (PI)",
+"como": "a Lua se põe às 05:59, antes do fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "a Lua se põe às 06:00, antes do fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Brasília (DF)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "visível do começo ao fim",
+"ini": "01:25",
+"mx": "03:14",
+"fim": "05:03"
+},
+{
+"c": "Corumbá (MS)",
+"como": "visível do começo ao fim",
+"ini": "01:25",
+"mx": "03:14",
+"fim": "05:03"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "visível do começo ao fim",
+"ini": "01:25",
+"mx": "03:14",
+"fim": "05:03"
+},
+{
+"c": "Goiânia (GO)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Sinop (MT)",
+"como": "visível do começo ao fim",
+"ini": "01:25",
+"mx": "03:14",
+"fim": "05:03"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Campinas (SP)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "São Paulo (SP)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Vitória (ES)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Chapecó (SC)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Curitiba (PR)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Joinville (SC)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Londrina (PR)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Pelotas (RS)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "visível do começo ao fim",
+"ini": "02:25",
+"mx": "04:14",
+"fim": "06:03"
+}
+]
+},
+{
+"data": "12 de janeiro de 2028, quarta-feira",
+"iso": "2028-01-12",
+"nome": "Eclipse parcial da Lua",
+"brasil": "Visível em todas as 50 cidades. 7% do diâmetro da Lua entra na sombra.",
+"maximo": "01:13 (Brasília)",
+"sol": false,
+"colunas": [
+"Início da fase parcial",
+"Máximo",
+"Fim da fase parcial"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "visível do começo ao fim",
+"ini": "23:46 (11/01)",
+"mx": "00:13",
+"fim": "00:40"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "visível do começo ao fim",
+"ini": "22:46",
+"mx": "23:13",
+"fim": "23:40"
+},
+{
+"c": "Macapá (AP)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Manaus (AM)",
+"como": "visível do começo ao fim",
+"ini": "23:46 (11/01)",
+"mx": "00:13",
+"fim": "00:40"
+},
+{
+"c": "Marabá (PA)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Palmas (TO)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "visível do começo ao fim",
+"ini": "23:46 (11/01)",
+"mx": "00:13",
+"fim": "00:40"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "visível do começo ao fim",
+"ini": "22:46",
+"mx": "23:13",
+"fim": "23:40"
+},
+{
+"c": "Santarém (PA)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "visível do começo ao fim",
+"ini": "22:46",
+"mx": "23:13",
+"fim": "23:40"
+},
+{
+"c": "Aracaju (SE)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Barreiras (BA)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "visível do começo ao fim",
+"ini": "01:46",
+"mx": "02:13",
+"fim": "02:40"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Maceió (AL)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Natal (RN)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Petrolina (PE)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Recife (PE)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Salvador (BA)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "São Luís (MA)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Teresina (PI)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Brasília (DF)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "visível do começo ao fim",
+"ini": "23:46 (11/01)",
+"mx": "00:13",
+"fim": "00:40"
+},
+{
+"c": "Corumbá (MS)",
+"como": "visível do começo ao fim",
+"ini": "23:46 (11/01)",
+"mx": "00:13",
+"fim": "00:40"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "visível do começo ao fim",
+"ini": "23:46 (11/01)",
+"mx": "00:13",
+"fim": "00:40"
+},
+{
+"c": "Goiânia (GO)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Sinop (MT)",
+"como": "visível do começo ao fim",
+"ini": "23:46 (11/01)",
+"mx": "00:13",
+"fim": "00:40"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Campinas (SP)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "São Paulo (SP)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Vitória (ES)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Chapecó (SC)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Curitiba (PR)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Joinville (SC)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Londrina (PR)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Pelotas (RS)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "visível do começo ao fim",
+"ini": "00:46",
+"mx": "01:13",
+"fim": "01:40"
+}
+]
+},
+{
+"data": "26 de janeiro de 2028, quarta-feira",
+"iso": "2028-01-26",
+"nome": "Eclipse anular do Sol",
+"brasil": "Visível em todas as 50 cidades. Anular em Tabatinga e Manaus; parcial no restante, de 3% a 82% do Sol coberto.",
+"maximo": "varia com a cidade",
+"sol": true,
+"colunas": [
+"Início",
+"Máximo",
+"Fim"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "parcial, 74% coberto",
+"ini": "10:06",
+"mx": "12:07",
+"fim": "14:04"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "parcial, 77% coberto",
+"ini": "08:41",
+"mx": "10:37",
+"fim": "12:43"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "parcial, 80% coberto",
+"ini": "07:14",
+"mx": "08:48",
+"fim": "10:44"
+},
+{
+"c": "Macapá (AP)",
+"como": "parcial, 82% coberto",
+"ini": "10:00",
+"mx": "12:03",
+"fim": "14:02"
+},
+{
+"c": "Manaus (AM)",
+"como": "anular, anel de fogo por 7 min 12 s",
+"ini": "08:35",
+"mx": "10:28",
+"fim": "12:34"
+},
+{
+"c": "Marabá (PA)",
+"como": "parcial, 65% coberto",
+"ini": "10:00",
+"mx": "11:57",
+"fim": "13:52"
+},
+{
+"c": "Palmas (TO)",
+"como": "parcial, 50% coberto",
+"ini": "09:59",
+"mx": "11:50",
+"fim": "13:39"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "parcial, 74% coberto",
+"ini": "08:25",
+"mx": "10:09",
+"fim": "12:09"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "parcial, 72% coberto",
+"ini": "07:19",
+"mx": "08:57",
+"fim": "10:55"
+},
+{
+"c": "Santarém (PA)",
+"como": "parcial, 82% coberto",
+"ini": "09:48",
+"mx": "11:46",
+"fim": "13:49"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "anular, anel de fogo por 9 min 31 s",
+"ini": "07:18",
+"mx": "08:58",
+"fim": "10:59"
+},
+{
+"c": "Aracaju (SE)",
+"como": "parcial, 27% coberto",
+"ini": "10:41",
+"mx": "12:16",
+"fim": "13:45"
+},
+{
+"c": "Barreiras (BA)",
+"como": "parcial, 39% coberto",
+"ini": "10:10",
+"mx": "11:55",
+"fim": "13:36"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "parcial, 32% coberto",
+"ini": "12:03",
+"mx": "13:43",
+"fim": "15:10"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "parcial, 46% coberto",
+"ini": "10:38",
+"mx": "12:29",
+"fim": "14:09"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "parcial, 61% coberto",
+"ini": "10:04",
+"mx": "12:02",
+"fim": "13:54"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "parcial, 30% coberto",
+"ini": "10:51",
+"mx": "12:30",
+"fim": "13:59"
+},
+{
+"c": "Maceió (AL)",
+"como": "parcial, 27% coberto",
+"ini": "10:46",
+"mx": "12:22",
+"fim": "13:50"
+},
+{
+"c": "Natal (RN)",
+"como": "parcial, 34% coberto",
+"ini": "10:50",
+"mx": "12:32",
+"fim": "14:03"
+},
+{
+"c": "Petrolina (PE)",
+"como": "parcial, 37% coberto",
+"ini": "10:27",
+"mx": "12:12",
+"fim": "13:49"
+},
+{
+"c": "Recife (PE)",
+"como": "parcial, 29% coberto",
+"ini": "10:50",
+"mx": "12:28",
+"fim": "13:56"
+},
+{
+"c": "Salvador (BA)",
+"como": "parcial, 25% coberto",
+"ini": "10:35",
+"mx": "12:09",
+"fim": "13:37"
+},
+{
+"c": "São Luís (MA)",
+"como": "parcial, 62% coberto",
+"ini": "10:18",
+"mx": "12:17",
+"fim": "14:07"
+},
+{
+"c": "Teresina (PI)",
+"como": "parcial, 52% coberto",
+"ini": "10:20",
+"mx": "12:15",
+"fim": "14:01"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "parcial, 25% coberto",
+"ini": "10:26",
+"mx": "11:59",
+"fim": "13:28"
+},
+{
+"c": "Brasília (DF)",
+"como": "parcial, 35% coberto",
+"ini": "10:02",
+"mx": "11:41",
+"fim": "13:20"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "parcial, 30% coberto",
+"ini": "08:49",
+"mx": "10:18",
+"fim": "11:53"
+},
+{
+"c": "Corumbá (MS)",
+"como": "parcial, 37% coberto",
+"ini": "08:40",
+"mx": "10:13",
+"fim": "11:54"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "parcial, 46% coberto",
+"ini": "08:41",
+"mx": "10:20",
+"fim": "12:08"
+},
+{
+"c": "Goiânia (GO)",
+"como": "parcial, 34% coberto",
+"ini": "09:59",
+"mx": "11:36",
+"fim": "13:15"
+},
+{
+"c": "Sinop (MT)",
+"como": "parcial, 56% coberto",
+"ini": "08:41",
+"mx": "10:27",
+"fim": "12:22"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "parcial, 19% coberto",
+"ini": "10:20",
+"mx": "11:43",
+"fim": "13:06"
+},
+{
+"c": "Campinas (SP)",
+"como": "parcial, 16% coberto",
+"ini": "10:14",
+"mx": "11:32",
+"fim": "12:51"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "parcial, 26% coberto",
+"ini": "10:16",
+"mx": "11:49",
+"fim": "13:20"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "parcial, 23% coberto",
+"ini": "10:00",
+"mx": "11:23",
+"fim": "12:51"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "parcial, 21% coberto",
+"ini": "10:08",
+"mx": "11:32",
+"fim": "12:58"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "parcial, 12% coberto",
+"ini": "10:29",
+"mx": "11:40",
+"fim": "12:51"
+},
+{
+"c": "São Paulo (SP)",
+"como": "parcial, 14% coberto",
+"ini": "10:17",
+"mx": "11:32",
+"fim": "12:48"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "parcial, 27% coberto",
+"ini": "10:04",
+"mx": "11:35",
+"fim": "13:07"
+},
+{
+"c": "Vitória (ES)",
+"como": "parcial, 13% coberto",
+"ini": "10:35",
+"mx": "11:50",
+"fim": "13:04"
+},
+{
+"c": "Chapecó (SC)",
+"como": "parcial, 12% coberto",
+"ini": "10:08",
+"mx": "11:16",
+"fim": "12:27"
+},
+{
+"c": "Curitiba (PR)",
+"como": "parcial, 13% coberto",
+"ini": "10:13",
+"mx": "11:24",
+"fim": "12:37"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "parcial, 8% coberto",
+"ini": "10:22",
+"mx": "11:23",
+"fim": "12:26"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "parcial, 17% coberto",
+"ini": "09:59",
+"mx": "11:13",
+"fim": "12:32"
+},
+{
+"c": "Joinville (SC)",
+"como": "parcial, 11% coberto",
+"ini": "10:17",
+"mx": "11:24",
+"fim": "12:33"
+},
+{
+"c": "Londrina (PR)",
+"como": "parcial, 20% coberto",
+"ini": "10:02",
+"mx": "11:22",
+"fim": "12:46"
+},
+{
+"c": "Pelotas (RS)",
+"como": "parcial, 3% coberto",
+"ini": "10:28",
+"mx": "11:13",
+"fim": "11:59"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "parcial, 6% coberto",
+"ini": "10:23",
+"mx": "11:16",
+"fim": "12:11"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "parcial, 8% coberto",
+"ini": "10:14",
+"mx": "11:12",
+"fim": "12:12"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "parcial, 9% coberto",
+"ini": "10:06",
+"mx": "11:06",
+"fim": "12:09"
+}
+]
+},
+{
+"data": "26 de junho de 2029, terça-feira",
+"iso": "2029-06-26",
+"nome": "Eclipse total da Lua",
+"brasil": "Visível em todas as 50 cidades. Fase total de 1 h 42 min.",
+"maximo": "00:22 (Brasília)",
+"sol": false,
+"colunas": [
+"Início da fase parcial",
+"Máximo",
+"Fim da fase parcial"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "visível do começo ao fim",
+"ini": "21:33",
+"mx": "23:22",
+"fim": "01:12 (26/06)"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "visível do começo ao fim",
+"ini": "20:33",
+"mx": "22:22",
+"fim": "00:12 (26/06)"
+},
+{
+"c": "Macapá (AP)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Manaus (AM)",
+"como": "visível do começo ao fim",
+"ini": "21:33",
+"mx": "23:22",
+"fim": "01:12 (26/06)"
+},
+{
+"c": "Marabá (PA)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Palmas (TO)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "visível do começo ao fim",
+"ini": "21:33",
+"mx": "23:22",
+"fim": "01:12 (26/06)"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "visível do começo ao fim",
+"ini": "20:33",
+"mx": "22:22",
+"fim": "00:12 (26/06)"
+},
+{
+"c": "Santarém (PA)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "visível do começo ao fim",
+"ini": "20:33",
+"mx": "22:22",
+"fim": "00:12 (26/06)"
+},
+{
+"c": "Aracaju (SE)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Barreiras (BA)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "visível do começo ao fim",
+"ini": "23:33 (25/06)",
+"mx": "01:22",
+"fim": "03:12"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Maceió (AL)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Natal (RN)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Petrolina (PE)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Recife (PE)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Salvador (BA)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "São Luís (MA)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Teresina (PI)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Brasília (DF)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "visível do começo ao fim",
+"ini": "21:33",
+"mx": "23:22",
+"fim": "01:12 (26/06)"
+},
+{
+"c": "Corumbá (MS)",
+"como": "visível do começo ao fim",
+"ini": "21:33",
+"mx": "23:22",
+"fim": "01:12 (26/06)"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "visível do começo ao fim",
+"ini": "21:33",
+"mx": "23:22",
+"fim": "01:12 (26/06)"
+},
+{
+"c": "Goiânia (GO)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Sinop (MT)",
+"como": "visível do começo ao fim",
+"ini": "21:33",
+"mx": "23:22",
+"fim": "01:12 (26/06)"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Campinas (SP)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "São Paulo (SP)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Vitória (ES)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Chapecó (SC)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Curitiba (PR)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Joinville (SC)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Londrina (PR)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Pelotas (RS)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "visível do começo ao fim",
+"ini": "22:33 (25/06)",
+"mx": "00:22",
+"fim": "02:12"
+}
+]
+},
+{
+"data": "20 de dezembro de 2029, quinta-feira",
+"iso": "2029-12-20",
+"nome": "Eclipse total da Lua",
+"brasil": "Visível em todas as 50 cidades; em 40 delas a Lua nasce ou se põe durante o eclipse. Fase total de 54 min.",
+"maximo": "19:42 (Brasília)",
+"sol": false,
+"colunas": [
+"Início da fase parcial",
+"Máximo",
+"Fim da fase parcial"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "a Lua nasce às 18:13, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "a Lua nasce às 17:55, com o eclipse em andamento",
+"ini": "16:56",
+"mx": "18:42",
+"fim": "20:29"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "a Lua nasce às 18:04, com o eclipse em andamento",
+"ini": "15:56",
+"mx": "17:42",
+"fim": "19:29"
+},
+{
+"c": "Macapá (AP)",
+"como": "a Lua nasce às 18:21, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Manaus (AM)",
+"como": "a Lua nasce às 18:03, com o eclipse em andamento",
+"ini": "16:56",
+"mx": "18:42",
+"fim": "20:29"
+},
+{
+"c": "Marabá (PA)",
+"como": "a Lua nasce às 18:22, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Palmas (TO)",
+"como": "a Lua nasce às 18:28, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "a Lua nasce às 18:29, com o eclipse em andamento",
+"ini": "16:56",
+"mx": "18:42",
+"fim": "20:29"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "a Lua nasce às 17:48, com o eclipse em andamento",
+"ini": "15:56",
+"mx": "17:42",
+"fim": "19:29"
+},
+{
+"c": "Santarém (PA)",
+"como": "a Lua nasce às 18:40, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "a Lua nasce às 17:46, com o eclipse em andamento",
+"ini": "15:56",
+"mx": "17:42",
+"fim": "19:29"
+},
+{
+"c": "Aracaju (SE)",
+"como": "visível do começo ao fim",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Barreiras (BA)",
+"como": "a Lua nasce às 18:17, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "visível do começo ao fim",
+"ini": "18:56",
+"mx": "20:42",
+"fim": "22:29"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "visível do começo ao fim",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "a Lua nasce às 18:16, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "visível do começo ao fim",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Maceió (AL)",
+"como": "visível do começo ao fim",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Natal (RN)",
+"como": "visível do começo ao fim",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Petrolina (PE)",
+"como": "visível do começo ao fim",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Recife (PE)",
+"como": "visível do começo ao fim",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Salvador (BA)",
+"como": "visível do começo ao fim",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "São Luís (MA)",
+"como": "a Lua nasce às 17:57, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Teresina (PI)",
+"como": "visível do começo ao fim",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "a Lua nasce às 18:05, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Brasília (DF)",
+"como": "a Lua nasce às 18:36, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "a Lua nasce às 18:13, com o eclipse em andamento",
+"ini": "16:56",
+"mx": "18:42",
+"fim": "20:29"
+},
+{
+"c": "Corumbá (MS)",
+"como": "a Lua nasce às 18:23, com o eclipse em andamento",
+"ini": "16:56",
+"mx": "18:42",
+"fim": "20:29"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "a Lua nasce às 18:10, com o eclipse em andamento",
+"ini": "16:56",
+"mx": "18:42",
+"fim": "20:29"
+},
+{
+"c": "Goiânia (GO)",
+"como": "a Lua nasce às 18:44, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Sinop (MT)",
+"como": "a Lua nasce às 18:00, com o eclipse em andamento",
+"ini": "16:56",
+"mx": "18:42",
+"fim": "20:29"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "a Lua nasce às 18:28, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Campinas (SP)",
+"como": "a Lua nasce às 18:47, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "a Lua nasce às 18:21, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "a Lua nasce às 19:04, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "a Lua nasce às 18:47, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "a Lua nasce às 18:31, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "São Paulo (SP)",
+"como": "a Lua nasce às 18:47, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "a Lua nasce às 18:44, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Vitória (ES)",
+"como": "a Lua nasce às 18:14, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Chapecó (SC)",
+"como": "a Lua nasce às 19:20, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Curitiba (PR)",
+"como": "a Lua nasce às 19:02, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "a Lua nasce às 19:04, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "a Lua nasce às 19:24, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Joinville (SC)",
+"como": "a Lua nasce às 19:02, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Londrina (PR)",
+"como": "a Lua nasce às 19:05, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Pelotas (RS)",
+"como": "a Lua nasce às 19:29, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "a Lua nasce às 19:21, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "a Lua nasce às 19:31, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "a Lua nasce às 19:44, com o eclipse em andamento",
+"ini": "17:56",
+"mx": "19:42",
+"fim": "21:29"
+}
+]
+},
+{
+"data": "9 de dezembro de 2030, segunda-feira",
+"iso": "2030-12-09",
+"nome": "Eclipse penumbral da Lua",
+"brasil": "Visível em todas as 50 cidades; em 49 delas a Lua nasce ou se põe durante o eclipse. Escurecimento leve, perceptível perto do máximo.",
+"maximo": "19:28 (Brasília)",
+"sol": false,
+"colunas": [
+"Entra na penumbra",
+"Máximo",
+"Sai da penumbra"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "a Lua nasce às 18:07, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "a Lua nasce às 17:51, com o eclipse em andamento",
+"ini": "16:08",
+"mx": "18:28",
+"fim": "20:47"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "a Lua nasce às 17:58, com o eclipse em andamento",
+"ini": "15:08",
+"mx": "17:28",
+"fim": "19:47"
+},
+{
+"c": "Macapá (AP)",
+"como": "a Lua nasce às 18:15, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Manaus (AM)",
+"como": "a Lua nasce às 17:58, com o eclipse em andamento",
+"ini": "16:08",
+"mx": "18:28",
+"fim": "20:47"
+},
+{
+"c": "Marabá (PA)",
+"como": "a Lua nasce às 18:16, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Palmas (TO)",
+"como": "a Lua nasce às 18:21, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "a Lua nasce às 18:23, com o eclipse em andamento",
+"ini": "16:08",
+"mx": "18:28",
+"fim": "20:47"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "a Lua nasce às 17:41, com o eclipse em andamento",
+"ini": "15:08",
+"mx": "17:28",
+"fim": "19:47"
+},
+{
+"c": "Santarém (PA)",
+"como": "a Lua nasce às 18:35, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "a Lua nasce às 17:40, com o eclipse em andamento",
+"ini": "15:08",
+"mx": "17:28",
+"fim": "19:47"
+},
+{
+"c": "Aracaju (SE)",
+"como": "a Lua nasce às 17:36, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Barreiras (BA)",
+"como": "a Lua nasce às 18:11, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "visível do começo ao fim",
+"ini": "18:08",
+"mx": "20:28",
+"fim": "22:47"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "a Lua nasce às 17:30, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "a Lua nasce às 18:10, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "a Lua nasce às 17:20, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Maceió (AL)",
+"como": "a Lua nasce às 17:28, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Natal (RN)",
+"como": "a Lua nasce às 17:20, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Petrolina (PE)",
+"como": "a Lua nasce às 17:48, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Recife (PE)",
+"como": "a Lua nasce às 17:22, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Salvador (BA)",
+"como": "a Lua nasce às 17:46, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "São Luís (MA)",
+"como": "a Lua nasce às 17:52, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Teresina (PI)",
+"como": "a Lua nasce às 17:50, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "a Lua nasce às 17:59, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Brasília (DF)",
+"como": "a Lua nasce às 18:29, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "a Lua nasce às 18:06, com o eclipse em andamento",
+"ini": "16:08",
+"mx": "18:28",
+"fim": "20:47"
+},
+{
+"c": "Corumbá (MS)",
+"como": "a Lua nasce às 18:16, com o eclipse em andamento",
+"ini": "16:08",
+"mx": "18:28",
+"fim": "20:47"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "a Lua nasce às 18:03, com o eclipse em andamento",
+"ini": "16:08",
+"mx": "18:28",
+"fim": "20:47"
+},
+{
+"c": "Goiânia (GO)",
+"como": "a Lua nasce às 18:37, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Sinop (MT)",
+"como": "a Lua nasce às 17:54, com o eclipse em andamento",
+"ini": "16:08",
+"mx": "18:28",
+"fim": "20:47"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "a Lua nasce às 18:21, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Campinas (SP)",
+"como": "a Lua nasce às 18:40, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "a Lua nasce às 18:14, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "a Lua nasce às 18:56, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "a Lua nasce às 18:40, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "a Lua nasce às 18:24, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "São Paulo (SP)",
+"como": "a Lua nasce às 18:39, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "a Lua nasce às 18:37, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Vitória (ES)",
+"como": "a Lua nasce às 18:06, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Chapecó (SC)",
+"como": "a Lua nasce às 19:11, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Curitiba (PR)",
+"como": "a Lua nasce às 18:54, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "a Lua nasce às 18:55, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "a Lua nasce às 19:16, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Joinville (SC)",
+"como": "a Lua nasce às 18:54, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Londrina (PR)",
+"como": "a Lua nasce às 18:57, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Pelotas (RS)",
+"como": "a Lua nasce às 19:21, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "a Lua nasce às 19:12, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "a Lua nasce às 19:22, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "a Lua nasce às 19:36, com o eclipse em andamento",
+"ini": "17:08",
+"mx": "19:28",
+"fim": "21:47"
+}
+]
+},
+{
+"data": "7 de maio de 2031, quarta-feira",
+"iso": "2031-05-07",
+"nome": "Eclipse penumbral da Lua",
+"brasil": "Visível em todas as 50 cidades. Escurecimento leve, difícil de notar a olho nu.",
+"maximo": "00:51 (Brasília)",
+"sol": false,
+"colunas": [
+"Entra na penumbra",
+"Máximo",
+"Sai da penumbra"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "visível do começo ao fim",
+"ini": "21:52",
+"mx": "23:51",
+"fim": "01:49 (07/05)"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "visível do começo ao fim",
+"ini": "20:52",
+"mx": "22:51",
+"fim": "00:49 (07/05)"
+},
+{
+"c": "Macapá (AP)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Manaus (AM)",
+"como": "visível do começo ao fim",
+"ini": "21:52",
+"mx": "23:51",
+"fim": "01:49 (07/05)"
+},
+{
+"c": "Marabá (PA)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Palmas (TO)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "visível do começo ao fim",
+"ini": "21:52",
+"mx": "23:51",
+"fim": "01:49 (07/05)"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "visível do começo ao fim",
+"ini": "20:52",
+"mx": "22:51",
+"fim": "00:49 (07/05)"
+},
+{
+"c": "Santarém (PA)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "visível do começo ao fim",
+"ini": "20:52",
+"mx": "22:51",
+"fim": "00:49 (07/05)"
+},
+{
+"c": "Aracaju (SE)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Barreiras (BA)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "visível do começo ao fim",
+"ini": "23:52 (06/05)",
+"mx": "01:51",
+"fim": "03:49"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Maceió (AL)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Natal (RN)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Petrolina (PE)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Recife (PE)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Salvador (BA)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "São Luís (MA)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Teresina (PI)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Brasília (DF)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "visível do começo ao fim",
+"ini": "21:52",
+"mx": "23:51",
+"fim": "01:49 (07/05)"
+},
+{
+"c": "Corumbá (MS)",
+"como": "visível do começo ao fim",
+"ini": "21:52",
+"mx": "23:51",
+"fim": "01:49 (07/05)"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "visível do começo ao fim",
+"ini": "21:52",
+"mx": "23:51",
+"fim": "01:49 (07/05)"
+},
+{
+"c": "Goiânia (GO)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Sinop (MT)",
+"como": "visível do começo ao fim",
+"ini": "21:52",
+"mx": "23:51",
+"fim": "01:49 (07/05)"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Campinas (SP)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "São Paulo (SP)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Vitória (ES)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Chapecó (SC)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Curitiba (PR)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Joinville (SC)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Londrina (PR)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Pelotas (RS)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "visível do começo ao fim",
+"ini": "22:52 (06/05)",
+"mx": "00:51",
+"fim": "02:49"
+}
+]
+},
+{
+"data": "5 de junho de 2031, quinta-feira",
+"iso": "2031-06-05",
+"nome": "Eclipse penumbral da Lua",
+"brasil": "Visível só em Cruzeiro do Sul (AC); a Lua nasce ou se põe durante o eclipse. Escurecimento leve, difícil de notar a olho nu.",
+"maximo": "08:44 (Brasília)",
+"sol": false,
+"colunas": [
+"Entra na penumbra",
+"Máximo",
+"Sai da penumbra"
+],
+"cidades": [
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "a Lua se põe às 05:57, antes do fim",
+"ini": "05:57",
+"mx": "06:44",
+"fim": "07:31"
+}
+]
+},
+{
+"data": "30 de outubro de 2031, quinta-feira",
+"iso": "2031-10-30",
+"nome": "Eclipse penumbral da Lua",
+"brasil": "Visível em todas as 50 cidades; em 44 delas a Lua nasce ou se põe durante o eclipse. Escurecimento leve, difícil de notar a olho nu.",
+"maximo": "04:46 (Brasília)",
+"sol": false,
+"colunas": [
+"Entra na penumbra",
+"Máximo",
+"Sai da penumbra"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "a Lua se põe às 05:56, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "visível do começo ao fim",
+"ini": "01:50",
+"mx": "03:46",
+"fim": "05:41"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "visível do começo ao fim",
+"ini": "00:50",
+"mx": "02:46",
+"fim": "04:41"
+},
+{
+"c": "Macapá (AP)",
+"como": "a Lua se põe às 06:08, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Manaus (AM)",
+"como": "visível do começo ao fim",
+"ini": "01:50",
+"mx": "03:46",
+"fim": "05:41"
+},
+{
+"c": "Marabá (PA)",
+"como": "a Lua se põe às 05:54, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Palmas (TO)",
+"como": "a Lua se põe às 05:45, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "visível do começo ao fim",
+"ini": "01:50",
+"mx": "03:46",
+"fim": "05:41"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "visível do começo ao fim",
+"ini": "00:50",
+"mx": "02:46",
+"fim": "04:41"
+},
+{
+"c": "Santarém (PA)",
+"como": "a Lua se põe às 06:20, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "visível do começo ao fim",
+"ini": "00:50",
+"mx": "02:46",
+"fim": "04:41"
+},
+{
+"c": "Aracaju (SE)",
+"como": "a Lua se põe às 04:58, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Barreiras (BA)",
+"como": "a Lua se põe às 05:29, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "a Lua se põe às 05:46, antes do fim",
+"ini": "03:50",
+"mx": "05:46",
+"fim": "07:41"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "a Lua se põe às 05:12, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "a Lua se põe às 05:47, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "a Lua se põe às 04:53, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Maceió (AL)",
+"como": "a Lua se põe às 04:54, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Natal (RN)",
+"como": "a Lua se põe às 04:56, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Petrolina (PE)",
+"como": "a Lua se põe às 05:14, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Recife (PE)",
+"como": "a Lua se põe às 04:52, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Salvador (BA)",
+"como": "a Lua se põe às 05:01, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "São Luís (MA)",
+"como": "a Lua se põe às 05:37, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Teresina (PI)",
+"como": "a Lua se põe às 05:28, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "a Lua se põe às 05:09, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Brasília (DF)",
+"como": "a Lua se põe às 05:37, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "a Lua se põe às 04:59, antes do fim",
+"ini": "01:50",
+"mx": "03:46",
+"fim": "05:41"
+},
+{
+"c": "Corumbá (MS)",
+"como": "a Lua se põe às 05:13, antes do fim",
+"ini": "01:50",
+"mx": "03:46",
+"fim": "05:41"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "a Lua se põe às 05:11, antes do fim",
+"ini": "01:50",
+"mx": "03:46",
+"fim": "05:41"
+},
+{
+"c": "Goiânia (GO)",
+"como": "a Lua se põe às 05:41, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Sinop (MT)",
+"como": "a Lua se põe às 05:13, antes do fim",
+"ini": "01:50",
+"mx": "03:46",
+"fim": "05:41"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "a Lua se põe às 05:15, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Campinas (SP)",
+"como": "a Lua se põe às 05:24, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "a Lua se põe às 05:19, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "a Lua se põe às 05:43, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "a Lua se põe às 05:30, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "a Lua se põe às 05:08, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "São Paulo (SP)",
+"como": "a Lua se põe às 05:22, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "a Lua se põe às 05:34, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Vitória (ES)",
+"como": "a Lua se põe às 05:00, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Chapecó (SC)",
+"como": "a Lua se põe às 05:42, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Curitiba (PR)",
+"como": "a Lua se põe às 05:30, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "a Lua se põe às 05:24, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "a Lua se põe às 05:52, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Joinville (SC)",
+"como": "a Lua se põe às 05:27, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Londrina (PR)",
+"como": "a Lua se põe às 05:41, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Pelotas (RS)",
+"como": "a Lua se põe às 05:34, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "a Lua se põe às 05:32, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "a Lua se põe às 05:43, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "a Lua se põe às 05:56, antes do fim",
+"ini": "02:50",
+"mx": "04:46",
+"fim": "06:41"
+}
+]
+},
+{
+"data": "14 de novembro de 2031, sexta-feira",
+"iso": "2031-11-14",
+"nome": "Eclipse híbrido do Sol",
+"brasil": "Visível só em Cruzeiro do Sul (AC), Porto Velho (RO), Rio Branco (AC) e Tabatinga (AM). Parcial, de 5% a 34% do Sol coberto.",
+"maximo": "varia com a cidade",
+"sol": true,
+"colunas": [
+"Início",
+"Máximo",
+"Fim"
+],
+"cidades": [
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "parcial, 34% coberto; o Sol se põe eclipsado às 17:48",
+"ini": "16:58",
+"mx": "17:49",
+"fim": "18:36"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "parcial, 5% coberto; o Sol se põe eclipsado às 18:14",
+"ini": "18:04",
+"mx": "18:47",
+"fim": "19:27"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "parcial, 17% coberto; o Sol se põe eclipsado às 17:32",
+"ini": "17:04",
+"mx": "17:48",
+"fim": "18:29"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "parcial, 33% coberto; o Sol se põe eclipsado às 17:32",
+"ini": "16:57",
+"mx": "17:49",
+"fim": "18:37"
+}
+]
+},
+{
+"data": "9 de maio de 2032, domingo",
+"iso": "2032-05-09",
+"nome": "Eclipse anular do Sol",
+"brasil": "Visível em 17 das 50 cidades, nas regiões Sudeste e Sul. Parcial, de 1% a 16% do Sol coberto.",
+"maximo": "varia com a cidade",
+"sol": true,
+"colunas": [
+"Início",
+"Máximo",
+"Fim"
+],
+"cidades": [
+{
+"c": "Belo Horizonte (MG)",
+"como": "parcial, 2% coberto",
+"ini": "08:53",
+"mx": "09:26",
+"fim": "10:01"
+},
+{
+"c": "Campinas (SP)",
+"como": "parcial, 4% coberto",
+"ini": "08:41",
+"mx": "09:19",
+"fim": "10:00"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "parcial, 1% coberto",
+"ini": "08:53",
+"mx": "09:13",
+"fim": "09:34"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "parcial, 2% coberto",
+"ini": "08:51",
+"mx": "09:19",
+"fim": "09:48"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "parcial, 8% coberto",
+"ini": "08:39",
+"mx": "09:26",
+"fim": "10:17"
+},
+{
+"c": "São Paulo (SP)",
+"como": "parcial, 6% coberto",
+"ini": "08:38",
+"mx": "09:20",
+"fim": "10:05"
+},
+{
+"c": "Vitória (ES)",
+"como": "parcial, 6% coberto",
+"ini": "08:48",
+"mx": "09:33",
+"fim": "10:21"
+},
+{
+"c": "Chapecó (SC)",
+"como": "parcial, 7% coberto",
+"ini": "08:30",
+"mx": "09:11",
+"fim": "09:54"
+},
+{
+"c": "Curitiba (PR)",
+"como": "parcial, 7% coberto",
+"ini": "08:33",
+"mx": "09:15",
+"fim": "10:01"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "parcial, 11% coberto",
+"ini": "08:27",
+"mx": "09:16",
+"fim": "10:10"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "parcial, 3% coberto",
+"ini": "08:38",
+"mx": "09:08",
+"fim": "09:41"
+},
+{
+"c": "Joinville (SC)",
+"como": "parcial, 9% coberto",
+"ini": "08:30",
+"mx": "09:16",
+"fim": "10:05"
+},
+{
+"c": "Londrina (PR)",
+"como": "parcial, 2% coberto",
+"ini": "08:44",
+"mx": "09:13",
+"fim": "09:43"
+},
+{
+"c": "Pelotas (RS)",
+"como": "parcial, 16% coberto",
+"ini": "08:19",
+"mx": "09:11",
+"fim": "10:08"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "parcial, 14% coberto",
+"ini": "08:22",
+"mx": "09:12",
+"fim": "10:08"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "parcial, 11% coberto",
+"ini": "08:24",
+"mx": "09:09",
+"fim": "09:59"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "parcial, 8% coberto",
+"ini": "08:25",
+"mx": "09:06",
+"fim": "09:49"
+}
+]
+},
+{
+"data": "18 de outubro de 2032, segunda-feira",
+"iso": "2032-10-18",
+"nome": "Eclipse total da Lua",
+"brasil": "Visível em 9 das 50 cidades, no Nordeste; em todas, a Lua nasce ou se põe durante o eclipse. Fase total de 47 min.",
+"maximo": "16:03 (Brasília)",
+"sol": false,
+"colunas": [
+"Início da fase parcial",
+"Máximo",
+"Fim da fase parcial"
+],
+"cidades": [
+{
+"c": "Aracaju (SE)",
+"como": "a Lua nasce às 17:26, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:03",
+"fim": "17:40"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "a Lua nasce às 18:01, com o eclipse em andamento",
+"ini": "15:25",
+"mx": "17:03",
+"fim": "18:40"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "a Lua nasce às 17:26, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:03",
+"fim": "17:40"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "a Lua nasce às 17:14, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:03",
+"fim": "17:40"
+},
+{
+"c": "Maceió (AL)",
+"como": "a Lua nasce às 17:19, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:03",
+"fim": "17:40"
+},
+{
+"c": "Natal (RN)",
+"como": "a Lua nasce às 17:14, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:03",
+"fim": "17:40"
+},
+{
+"c": "Petrolina (PE)",
+"como": "a Lua nasce às 17:39, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:03",
+"fim": "17:40"
+},
+{
+"c": "Recife (PE)",
+"como": "a Lua nasce às 17:14, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:03",
+"fim": "17:40"
+},
+{
+"c": "Salvador (BA)",
+"como": "a Lua nasce às 17:33, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:03",
+"fim": "17:40"
+}
+]
+},
+{
+"data": "14 de abril de 2033, quinta-feira",
+"iso": "2033-04-14",
+"nome": "Eclipse total da Lua",
+"brasil": "Visível em 19 das 50 cidades, nas regiões Nordeste, Sudeste e Sul; em todas, a Lua nasce ou se põe durante o eclipse. Fase total de 49 min.",
+"maximo": "16:13 (Brasília)",
+"sol": false,
+"colunas": [
+"Início da fase parcial",
+"Máximo",
+"Fim da fase parcial"
+],
+"cidades": [
+{
+"c": "Aracaju (SE)",
+"como": "a Lua nasce às 17:25, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Barreiras (BA)",
+"como": "a Lua nasce às 17:56, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "a Lua nasce às 18:11, com o eclipse em andamento",
+"ini": "15:25",
+"mx": "17:13",
+"fim": "19:00"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "a Lua nasce às 17:36, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "a Lua nasce às 17:18, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Maceió (AL)",
+"como": "a Lua nasce às 17:20, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Natal (RN)",
+"como": "a Lua nasce às 17:21, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Petrolina (PE)",
+"como": "a Lua nasce às 17:40, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Recife (PE)",
+"como": "a Lua nasce às 17:18, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Salvador (BA)",
+"como": "a Lua nasce às 17:29, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Teresina (PI)",
+"como": "a Lua nasce às 17:52, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "a Lua nasce às 17:37, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "a Lua nasce às 17:46, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Campinas (SP)",
+"como": "a Lua nasce às 17:57, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "a Lua nasce às 17:49, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "a Lua nasce às 17:41, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "São Paulo (SP)",
+"como": "a Lua nasce às 17:54, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Vitória (ES)",
+"como": "a Lua nasce às 17:31, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "a Lua nasce às 17:59, com o eclipse em andamento",
+"ini": "14:25",
+"mx": "16:13",
+"fim": "18:00"
+}
+]
+},
+{
+"data": "23 de setembro de 2033, sexta-feira",
+"iso": "2033-09-23",
+"nome": "Eclipse parcial do Sol",
+"brasil": "Visível só em Pelotas (RS), Porto Alegre (RS), Santa Maria (RS) e Uruguaiana (RS). Parcial, de menos de 1% a 2% do Sol coberto.",
+"maximo": "varia com a cidade",
+"sol": true,
+"colunas": [
+"Início",
+"Máximo",
+"Fim"
+],
+"cidades": [
+{
+"c": "Pelotas (RS)",
+"como": "parcial, 2% coberto",
+"ini": "09:35",
+"mx": "10:08",
+"fim": "10:44"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "parcial, menos de 1% coberto",
+"ini": "09:48",
+"mx": "10:06",
+"fim": "10:26"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "parcial, 1% coberto",
+"ini": "09:35",
+"mx": "10:02",
+"fim": "10:29"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "parcial, 2% coberto",
+"ini": "09:23",
+"mx": "09:57",
+"fim": "10:34"
+}
+]
+},
+{
+"data": "8 de outubro de 2033, sábado",
+"iso": "2033-10-08",
+"nome": "Eclipse total da Lua",
+"brasil": "Visível em 11 das 50 cidades, nas regiões Norte, Centro-Oeste e Sul; em todas, a Lua nasce ou se põe durante o eclipse. Fase total de 1 h 19 min.",
+"maximo": "07:55 (Brasília)",
+"sol": false,
+"colunas": [
+"Início da fase parcial",
+"Máximo",
+"Fim da fase parcial"
+],
+"cidades": [
+{
+"c": "Boa Vista (RR)",
+"como": "a Lua se põe às 05:47, antes do fim",
+"ini": "05:14",
+"mx": "06:55",
+"fim": "08:36"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "a Lua se põe às 05:32, antes do fim",
+"ini": "04:14",
+"mx": "05:55",
+"fim": "07:36"
+},
+{
+"c": "Manaus (AM)",
+"como": "a Lua se põe às 05:42, antes do fim",
+"ini": "05:14",
+"mx": "06:55",
+"fim": "08:36"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "a Lua se põe às 05:56, antes do fim",
+"ini": "05:14",
+"mx": "06:55",
+"fim": "08:36"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "a Lua se põe às 05:12, antes do fim",
+"ini": "04:14",
+"mx": "05:55",
+"fim": "07:36"
+},
+{
+"c": "Santarém (PA)",
+"como": "a Lua se põe às 06:20, antes do fim",
+"ini": "06:14",
+"mx": "07:55",
+"fim": "09:36"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "a Lua se põe às 05:23, antes do fim",
+"ini": "04:14",
+"mx": "05:55",
+"fim": "07:36"
+},
+{
+"c": "Corumbá (MS)",
+"como": "a Lua se põe às 05:25, antes do fim",
+"ini": "05:14",
+"mx": "06:55",
+"fim": "08:36"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "a Lua se põe às 05:20, antes do fim",
+"ini": "05:14",
+"mx": "06:55",
+"fim": "08:36"
+},
+{
+"c": "Sinop (MT)",
+"como": "a Lua se põe às 05:20, antes do fim",
+"ini": "05:14",
+"mx": "06:55",
+"fim": "08:36"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "a Lua se põe às 06:18, antes do fim",
+"ini": "06:14",
+"mx": "07:55",
+"fim": "09:36"
+}
+]
+},
+{
+"data": "20 de março de 2034, segunda-feira",
+"iso": "2034-03-20",
+"nome": "Eclipse total do Sol",
+"brasil": "Visível em 28 das 50 cidades, nas regiões Norte, Nordeste, Centro-Oeste e Sudeste. Parcial, de menos de 1% a 91% do Sol coberto.",
+"maximo": "varia com a cidade",
+"sol": true,
+"colunas": [
+"Início",
+"Máximo",
+"Fim"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "parcial, 16% coberto; o Sol nasce eclipsado às 06:19",
+"ini": "04:49",
+"mx": "05:39",
+"fim": "06:34"
+},
+{
+"c": "Macapá (AP)",
+"como": "parcial, 3% coberto; o Sol nasce eclipsado às 06:29",
+"ini": "04:51",
+"mx": "05:41",
+"fim": "06:34"
+},
+{
+"c": "Marabá (PA)",
+"como": "parcial, 9% coberto; o Sol nasce eclipsado às 06:22",
+"ini": "04:49",
+"mx": "05:38",
+"fim": "06:31"
+},
+{
+"c": "Palmas (TO)",
+"como": "parcial, 8% coberto; o Sol nasce eclipsado às 06:18",
+"ini": "04:49",
+"mx": "05:37",
+"fim": "06:28"
+},
+{
+"c": "Aracaju (SE)",
+"como": "parcial, 62% coberto; o Sol nasce eclipsado às 05:33",
+"ini": "04:43",
+"mx": "05:34",
+"fim": "06:30"
+},
+{
+"c": "Barreiras (BA)",
+"como": "parcial, 23% coberto; o Sol nasce eclipsado às 06:05",
+"ini": "04:48",
+"mx": "05:35",
+"fim": "06:27"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "parcial, 91% coberto; o Sol nasce eclipsado às 06:15",
+"ini": "05:42",
+"mx": "06:37",
+"fim": "07:38"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "parcial, 90% coberto; o Sol nasce eclipsado às 05:39",
+"ini": "04:44",
+"mx": "05:37",
+"fim": "06:35"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "parcial, 18% coberto; o Sol nasce eclipsado às 06:15",
+"ini": "04:48",
+"mx": "05:37",
+"fim": "06:31"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "parcial, 78% coberto; o Sol nasce eclipsado às 05:25",
+"ini": "04:42",
+"mx": "05:35",
+"fim": "06:34"
+},
+{
+"c": "Maceió (AL)",
+"como": "parcial, 67% coberto; o Sol nasce eclipsado às 05:28",
+"ini": "04:43",
+"mx": "05:34",
+"fim": "06:31"
+},
+{
+"c": "Natal (RN)",
+"como": "parcial, 83% coberto; o Sol nasce eclipsado às 05:26",
+"ini": "04:42",
+"mx": "05:36",
+"fim": "06:35"
+},
+{
+"c": "Petrolina (PE)",
+"como": "parcial, 58% coberto; o Sol nasce eclipsado às 05:47",
+"ini": "04:44",
+"mx": "05:35",
+"fim": "06:30"
+},
+{
+"c": "Recife (PE)",
+"como": "parcial, 74% coberto; o Sol nasce eclipsado às 05:25",
+"ini": "04:42",
+"mx": "05:35",
+"fim": "06:33"
+},
+{
+"c": "Salvador (BA)",
+"como": "parcial, 53% coberto; o Sol nasce eclipsado às 05:39",
+"ini": "04:45",
+"mx": "05:34",
+"fim": "06:27"
+},
+{
+"c": "São Luís (MA)",
+"como": "parcial, 45% coberto; o Sol nasce eclipsado às 06:02",
+"ini": "04:47",
+"mx": "05:38",
+"fim": "06:34"
+},
+{
+"c": "Teresina (PI)",
+"como": "parcial, 54% coberto; o Sol nasce eclipsado às 05:56",
+"ini": "04:45",
+"mx": "05:36",
+"fim": "06:33"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "parcial, 39% coberto; o Sol nasce eclipsado às 05:48",
+"ini": "04:47",
+"mx": "05:34",
+"fim": "06:25"
+},
+{
+"c": "Brasília (DF)",
+"como": "parcial, 4% coberto; o Sol nasce eclipsado às 06:17",
+"ini": "04:52",
+"mx": "05:36",
+"fim": "06:23"
+},
+{
+"c": "Goiânia (GO)",
+"como": "parcial, menos de 1% coberto; o Sol nasce eclipsado às 06:22",
+"ini": "04:53",
+"mx": "05:36",
+"fim": "06:22"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "parcial, 13% coberto; o Sol nasce eclipsado às 06:01",
+"ini": "04:54",
+"mx": "05:35",
+"fim": "06:18"
+},
+{
+"c": "Campinas (SP)",
+"como": "parcial, menos de 1% coberto; o Sol nasce eclipsado às 06:13",
+"ini": "05:00",
+"mx": "05:36",
+"fim": "06:14"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "parcial, 20% coberto; o Sol nasce eclipsado às 06:00",
+"ini": "04:50",
+"mx": "05:35",
+"fim": "06:22"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "parcial, menos de 1% coberto; o Sol nasce eclipsado às 06:16",
+"ini": "04:58",
+"mx": "05:36",
+"fim": "06:17"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "parcial, 9% coberto; o Sol nasce eclipsado às 05:58",
+"ini": "04:58",
+"mx": "05:35",
+"fim": "06:14"
+},
+{
+"c": "São Paulo (SP)",
+"como": "parcial, menos de 1% coberto; o Sol nasce eclipsado às 06:11",
+"ini": "05:01",
+"mx": "05:36",
+"fim": "06:13"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "parcial, menos de 1% coberto; o Sol nasce eclipsado às 06:18",
+"ini": "04:55",
+"mx": "05:36",
+"fim": "06:20"
+},
+{
+"c": "Vitória (ES)",
+"como": "parcial, 24% coberto; o Sol nasce eclipsado às 05:46",
+"ini": "04:53",
+"mx": "05:34",
+"fim": "06:18"
+}
+]
+},
+{
+"data": "3 de abril de 2034, segunda-feira",
+"iso": "2034-04-03",
+"nome": "Eclipse penumbral da Lua",
+"brasil": "Visível em 26 das 50 cidades, nas regiões Nordeste, Centro-Oeste, Sudeste e Sul; em todas, a Lua nasce ou se põe durante o eclipse. Escurecimento leve, difícil de notar a olho nu.",
+"maximo": "16:06 (Brasília)",
+"sol": false,
+"colunas": [
+"Entra na penumbra",
+"Máximo",
+"Sai da penumbra"
+],
+"cidades": [
+{
+"c": "Aracaju (SE)",
+"como": "a Lua nasce às 17:33, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Barreiras (BA)",
+"como": "a Lua nasce às 18:05, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "a Lua nasce às 18:16, com o eclipse em andamento",
+"ini": "14:53",
+"mx": "17:06",
+"fim": "19:18"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "a Lua nasce às 17:41, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "a Lua nasce às 18:17, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "a Lua nasce às 17:25, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Maceió (AL)",
+"como": "a Lua nasce às 17:27, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Natal (RN)",
+"como": "a Lua nasce às 17:27, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Petrolina (PE)",
+"como": "a Lua nasce às 17:47, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Recife (PE)",
+"como": "a Lua nasce às 17:25, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Salvador (BA)",
+"como": "a Lua nasce às 17:38, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "São Luís (MA)",
+"como": "a Lua nasce às 18:05, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Teresina (PI)",
+"como": "a Lua nasce às 17:58, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "a Lua nasce às 17:46, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Brasília (DF)",
+"como": "a Lua nasce às 18:15, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "a Lua nasce às 17:57, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Campinas (SP)",
+"como": "a Lua nasce às 18:09, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "a Lua nasce às 17:58, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "a Lua nasce às 18:13, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "a Lua nasce às 17:53, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "São Paulo (SP)",
+"como": "a Lua nasce às 18:07, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "a Lua nasce às 18:16, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Vitória (ES)",
+"como": "a Lua nasce às 17:42, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Curitiba (PR)",
+"como": "a Lua nasce às 18:17, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "a Lua nasce às 18:13, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+},
+{
+"c": "Joinville (SC)",
+"como": "a Lua nasce às 18:15, com o eclipse em andamento",
+"ini": "13:53",
+"mx": "16:06",
+"fim": "18:18"
+}
+]
+},
+{
+"data": "12 de setembro de 2034, terça-feira",
+"iso": "2034-09-12",
+"nome": "Eclipse anular do Sol",
+"brasil": "Visível em todas as 50 cidades. Anular em Porto Alegre e Santa Maria; parcial no restante, de 1% a 91% do Sol coberto.",
+"maximo": "varia com a cidade",
+"sol": true,
+"colunas": [
+"Início",
+"Máximo",
+"Fim"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "parcial, 8% coberto",
+"ini": "12:55",
+"mx": "13:58",
+"fim": "14:55"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "parcial, 15% coberto",
+"ini": "10:57",
+"mx": "12:13",
+"fim": "13:29"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "parcial, 65% coberto",
+"ini": "09:16",
+"mx": "10:58",
+"fim": "12:47"
+},
+{
+"c": "Macapá (AP)",
+"como": "parcial, 8% coberto",
+"ini": "12:44",
+"mx": "13:47",
+"fim": "14:47"
+},
+{
+"c": "Manaus (AM)",
+"como": "parcial, 28% coberto",
+"ini": "10:55",
+"mx": "12:27",
+"fim": "13:55"
+},
+{
+"c": "Marabá (PA)",
+"como": "parcial, 17% coberto",
+"ini": "12:45",
+"mx": "14:03",
+"fim": "15:13"
+},
+{
+"c": "Palmas (TO)",
+"como": "parcial, 28% coberto",
+"ini": "12:44",
+"mx": "14:12",
+"fim": "15:30"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "parcial, 51% coberto",
+"ini": "10:42",
+"mx": "12:26",
+"fim": "14:08"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "parcial, 63% coberto",
+"ini": "09:31",
+"mx": "11:17",
+"fim": "13:04"
+},
+{
+"c": "Santarém (PA)",
+"como": "parcial, 18% coberto",
+"ini": "12:20",
+"mx": "13:41",
+"fim": "14:58"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "parcial, 50% coberto",
+"ini": "09:20",
+"mx": "11:00",
+"fim": "12:44"
+},
+{
+"c": "Aracaju (SE)",
+"como": "parcial, 17% coberto",
+"ini": "13:30",
+"mx": "14:39",
+"fim": "15:39"
+},
+{
+"c": "Barreiras (BA)",
+"como": "parcial, 29% coberto",
+"ini": "12:57",
+"mx": "14:23",
+"fim": "15:38"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "parcial, 1% coberto",
+"ini": "15:17",
+"mx": "15:40",
+"fim": "16:02"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "parcial, 3% coberto",
+"ini": "13:44",
+"mx": "14:27",
+"fim": "15:06"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "parcial, 15% coberto",
+"ini": "12:53",
+"mx": "14:07",
+"fim": "15:15"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "parcial, 7% coberto",
+"ini": "13:48",
+"mx": "14:39",
+"fim": "15:24"
+},
+{
+"c": "Maceió (AL)",
+"como": "parcial, 13% coberto",
+"ini": "13:38",
+"mx": "14:40",
+"fim": "15:35"
+},
+{
+"c": "Natal (RN)",
+"como": "parcial, 5% coberto",
+"ini": "13:52",
+"mx": "14:37",
+"fim": "15:18"
+},
+{
+"c": "Petrolina (PE)",
+"como": "parcial, 16% coberto",
+"ini": "13:19",
+"mx": "14:30",
+"fim": "15:32"
+},
+{
+"c": "Recife (PE)",
+"como": "parcial, 8% coberto",
+"ini": "13:45",
+"mx": "14:40",
+"fim": "15:29"
+},
+{
+"c": "Salvador (BA)",
+"como": "parcial, 24% coberto",
+"ini": "13:22",
+"mx": "14:38",
+"fim": "15:44"
+},
+{
+"c": "São Luís (MA)",
+"como": "parcial, 6% coberto",
+"ini": "13:16",
+"mx": "14:11",
+"fim": "15:01"
+},
+{
+"c": "Teresina (PI)",
+"como": "parcial, 9% coberto",
+"ini": "13:17",
+"mx": "14:19",
+"fim": "15:14"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "parcial, 32% coberto",
+"ini": "13:12",
+"mx": "14:35",
+"fim": "15:47"
+},
+{
+"c": "Brasília (DF)",
+"como": "parcial, 44% coberto",
+"ini": "12:45",
+"mx": "14:21",
+"fim": "15:44"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "parcial, 70% coberto",
+"ini": "11:25",
+"mx": "13:10",
+"fim": "14:44"
+},
+{
+"c": "Corumbá (MS)",
+"como": "parcial, 71% coberto",
+"ini": "11:14",
+"mx": "13:01",
+"fim": "14:38"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "parcial, 57% coberto",
+"ini": "11:15",
+"mx": "13:00",
+"fim": "14:35"
+},
+{
+"c": "Goiânia (GO)",
+"como": "parcial, 49% coberto",
+"ini": "12:40",
+"mx": "14:19",
+"fim": "15:45"
+},
+{
+"c": "Sinop (MT)",
+"como": "parcial, 45% coberto",
+"ini": "11:15",
+"mx": "12:56",
+"fim": "14:28"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "parcial, 51% coberto",
+"ini": "12:59",
+"mx": "14:33",
+"fim": "15:54"
+},
+{
+"c": "Campinas (SP)",
+"como": "parcial, 66% coberto",
+"ini": "12:51",
+"mx": "14:29",
+"fim": "15:55"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "parcial, 41% coberto",
+"ini": "13:00",
+"mx": "14:31",
+"fim": "15:49"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "parcial, 70% coberto",
+"ini": "12:37",
+"mx": "14:19",
+"fim": "15:50"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "parcial, 61% coberto",
+"ini": "12:47",
+"mx": "14:26",
+"fim": "15:53"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "parcial, 60% coberto",
+"ini": "13:02",
+"mx": "14:37",
+"fim": "15:58"
+},
+{
+"c": "São Paulo (SP)",
+"como": "parcial, 67% coberto",
+"ini": "12:52",
+"mx": "14:31",
+"fim": "15:56"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "parcial, 54% coberto",
+"ini": "12:45",
+"mx": "14:23",
+"fim": "15:49"
+},
+{
+"c": "Vitória (ES)",
+"como": "parcial, 48% coberto",
+"ini": "13:11",
+"mx": "14:40",
+"fim": "15:57"
+},
+{
+"c": "Chapecó (SC)",
+"como": "parcial, 88% coberto",
+"ini": "12:38",
+"mx": "14:21",
+"fim": "15:52"
+},
+{
+"c": "Curitiba (PR)",
+"como": "parcial, 77% coberto",
+"ini": "12:46",
+"mx": "14:27",
+"fim": "15:55"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "parcial, 84% coberto",
+"ini": "12:50",
+"mx": "14:29",
+"fim": "15:57"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "parcial, 86% coberto",
+"ini": "12:31",
+"mx": "14:15",
+"fim": "15:49"
+},
+{
+"c": "Joinville (SC)",
+"como": "parcial, 80% coberto",
+"ini": "12:48",
+"mx": "14:28",
+"fim": "15:56"
+},
+{
+"c": "Londrina (PR)",
+"como": "parcial, 73% coberto",
+"ini": "12:39",
+"mx": "14:21",
+"fim": "15:51"
+},
+{
+"c": "Pelotas (RS)",
+"como": "parcial, 91% coberto",
+"ini": "12:45",
+"mx": "14:24",
+"fim": "15:53"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "anular, anel de fogo por 2 min 16 s",
+"ini": "12:45",
+"mx": "14:25",
+"fim": "15:54"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "anular, anel de fogo por 1 min 34 s",
+"ini": "12:39",
+"mx": "14:20",
+"fim": "15:51"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "parcial, 90% coberto",
+"ini": "12:31",
+"mx": "14:13",
+"fim": "15:47"
+}
+]
+},
+{
+"data": "27 de setembro de 2034, quarta-feira",
+"iso": "2034-09-28",
+"nome": "Eclipse parcial da Lua",
+"brasil": "Visível em todas as 50 cidades. 1% do diâmetro da Lua entra na sombra.",
+"maximo": "23:46 (Brasília)",
+"sol": false,
+"colunas": [
+"Início da fase parcial",
+"Máximo",
+"Fim da fase parcial"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "visível do começo ao fim",
+"ini": "22:35",
+"mx": "22:46",
+"fim": "22:58"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "visível do começo ao fim",
+"ini": "21:35",
+"mx": "21:46",
+"fim": "21:58"
+},
+{
+"c": "Macapá (AP)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Manaus (AM)",
+"como": "visível do começo ao fim",
+"ini": "22:35",
+"mx": "22:46",
+"fim": "22:58"
+},
+{
+"c": "Marabá (PA)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Palmas (TO)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "visível do começo ao fim",
+"ini": "22:35",
+"mx": "22:46",
+"fim": "22:58"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "visível do começo ao fim",
+"ini": "21:35",
+"mx": "21:46",
+"fim": "21:58"
+},
+{
+"c": "Santarém (PA)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "visível do começo ao fim",
+"ini": "21:35",
+"mx": "21:46",
+"fim": "21:58"
+},
+{
+"c": "Aracaju (SE)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Barreiras (BA)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "visível do começo ao fim",
+"ini": "00:35",
+"mx": "00:46",
+"fim": "00:58"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Maceió (AL)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Natal (RN)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Petrolina (PE)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Recife (PE)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Salvador (BA)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "São Luís (MA)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Teresina (PI)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Brasília (DF)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "visível do começo ao fim",
+"ini": "22:35",
+"mx": "22:46",
+"fim": "22:58"
+},
+{
+"c": "Corumbá (MS)",
+"como": "visível do começo ao fim",
+"ini": "22:35",
+"mx": "22:46",
+"fim": "22:58"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "visível do começo ao fim",
+"ini": "22:35",
+"mx": "22:46",
+"fim": "22:58"
+},
+{
+"c": "Goiânia (GO)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Sinop (MT)",
+"como": "visível do começo ao fim",
+"ini": "22:35",
+"mx": "22:46",
+"fim": "22:58"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Campinas (SP)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "São Paulo (SP)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Vitória (ES)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Chapecó (SC)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Curitiba (PR)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Joinville (SC)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Londrina (PR)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Pelotas (RS)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "visível do começo ao fim",
+"ini": "23:35",
+"mx": "23:46",
+"fim": "23:58"
+}
+]
+},
+{
+"data": "22 de fevereiro de 2035, quinta-feira",
+"iso": "2035-02-22",
+"nome": "Eclipse penumbral da Lua",
+"brasil": "Visível em todas as 50 cidades; em todas, a Lua nasce ou se põe durante o eclipse. Escurecimento leve, perceptível perto do máximo.",
+"maximo": "06:05 (Brasília)",
+"sol": false,
+"colunas": [
+"Entra na penumbra",
+"Máximo",
+"Sai da penumbra"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "a Lua se põe às 06:24, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "a Lua se põe às 06:18, antes do fim",
+"ini": "02:57",
+"mx": "05:05",
+"fim": "07:13"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "a Lua se põe às 06:00, antes do fim",
+"ini": "01:57",
+"mx": "04:05",
+"fim": "06:13"
+},
+{
+"c": "Macapá (AP)",
+"como": "a Lua se põe às 06:36, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Manaus (AM)",
+"como": "a Lua se põe às 06:11, antes do fim",
+"ini": "02:57",
+"mx": "05:05",
+"fim": "07:13"
+},
+{
+"c": "Marabá (PA)",
+"como": "a Lua se põe às 06:24, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Palmas (TO)",
+"como": "a Lua se põe às 06:18, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "a Lua se põe às 06:23, antes do fim",
+"ini": "02:57",
+"mx": "05:05",
+"fim": "07:13"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "a Lua se põe às 05:39, antes do fim",
+"ini": "01:57",
+"mx": "04:05",
+"fim": "06:13"
+},
+{
+"c": "Santarém (PA)",
+"como": "a Lua se põe às 06:50, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "a Lua se põe às 05:51, antes do fim",
+"ini": "01:57",
+"mx": "04:05",
+"fim": "06:13"
+},
+{
+"c": "Aracaju (SE)",
+"como": "a Lua se põe às 05:30, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Barreiras (BA)",
+"como": "a Lua se põe às 06:02, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "a Lua se põe às 06:16, antes do fim",
+"ini": "04:57",
+"mx": "07:05",
+"fim": "09:13"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "a Lua se põe às 05:41, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "a Lua se põe às 06:17, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "a Lua se põe às 05:24, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Maceió (AL)",
+"como": "a Lua se põe às 05:26, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Natal (RN)",
+"como": "a Lua se põe às 05:26, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Petrolina (PE)",
+"como": "a Lua se põe às 05:46, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Recife (PE)",
+"como": "a Lua se põe às 05:23, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Salvador (BA)",
+"como": "a Lua se põe às 05:35, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "São Luís (MA)",
+"como": "a Lua se põe às 06:06, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Teresina (PI)",
+"como": "a Lua se põe às 05:58, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "a Lua se põe às 05:43, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Brasília (DF)",
+"como": "a Lua se põe às 06:12, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "a Lua se põe às 05:36, antes do fim",
+"ini": "02:57",
+"mx": "05:05",
+"fim": "07:13"
+},
+{
+"c": "Corumbá (MS)",
+"como": "a Lua se põe às 05:50, antes do fim",
+"ini": "02:57",
+"mx": "05:05",
+"fim": "07:13"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "a Lua se põe às 05:46, antes do fim",
+"ini": "02:57",
+"mx": "05:05",
+"fim": "07:13"
+},
+{
+"c": "Goiânia (GO)",
+"como": "a Lua se põe às 06:17, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Sinop (MT)",
+"como": "a Lua se põe às 05:46, antes do fim",
+"ini": "02:57",
+"mx": "05:05",
+"fim": "07:13"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "a Lua se põe às 05:52, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Campinas (SP)",
+"como": "a Lua se põe às 06:03, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "a Lua se põe às 05:54, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "a Lua se põe às 06:21, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "a Lua se põe às 06:07, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "a Lua se põe às 05:46, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "São Paulo (SP)",
+"como": "a Lua se põe às 06:01, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "a Lua se põe às 06:11, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Vitória (ES)",
+"como": "a Lua se põe às 05:37, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Chapecó (SC)",
+"como": "a Lua se põe às 06:22, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Curitiba (PR)",
+"como": "a Lua se põe às 06:10, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "a Lua se põe às 06:05, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "a Lua se põe às 06:32, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Joinville (SC)",
+"como": "a Lua se põe às 06:07, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Londrina (PR)",
+"como": "a Lua se põe às 06:20, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Pelotas (RS)",
+"como": "a Lua se põe às 06:17, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "a Lua se põe às 06:14, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "a Lua se põe às 06:25, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "a Lua se põe às 06:39, antes do fim",
+"ini": "03:57",
+"mx": "06:05",
+"fim": "08:13"
+}
+]
+},
+{
+"data": "18 de agosto de 2035, sábado",
+"iso": "2035-08-19",
+"nome": "Eclipse parcial da Lua",
+"brasil": "Visível em todas as 50 cidades. 10% do diâmetro da Lua entra na sombra.",
+"maximo": "22:11 (Brasília)",
+"sol": false,
+"colunas": [
+"Início da fase parcial",
+"Máximo",
+"Fim da fase parcial"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "visível do começo ao fim",
+"ini": "20:34",
+"mx": "21:11",
+"fim": "21:49"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "visível do começo ao fim",
+"ini": "19:34",
+"mx": "20:11",
+"fim": "20:49"
+},
+{
+"c": "Macapá (AP)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Manaus (AM)",
+"como": "visível do começo ao fim",
+"ini": "20:34",
+"mx": "21:11",
+"fim": "21:49"
+},
+{
+"c": "Marabá (PA)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Palmas (TO)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "visível do começo ao fim",
+"ini": "20:34",
+"mx": "21:11",
+"fim": "21:49"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "visível do começo ao fim",
+"ini": "19:34",
+"mx": "20:11",
+"fim": "20:49"
+},
+{
+"c": "Santarém (PA)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "visível do começo ao fim",
+"ini": "19:34",
+"mx": "20:11",
+"fim": "20:49"
+},
+{
+"c": "Aracaju (SE)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Barreiras (BA)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "visível do começo ao fim",
+"ini": "22:34",
+"mx": "23:11",
+"fim": "23:49"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Maceió (AL)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Natal (RN)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Petrolina (PE)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Recife (PE)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Salvador (BA)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "São Luís (MA)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Teresina (PI)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Brasília (DF)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "visível do começo ao fim",
+"ini": "20:34",
+"mx": "21:11",
+"fim": "21:49"
+},
+{
+"c": "Corumbá (MS)",
+"como": "visível do começo ao fim",
+"ini": "20:34",
+"mx": "21:11",
+"fim": "21:49"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "visível do começo ao fim",
+"ini": "20:34",
+"mx": "21:11",
+"fim": "21:49"
+},
+{
+"c": "Goiânia (GO)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Sinop (MT)",
+"como": "visível do começo ao fim",
+"ini": "20:34",
+"mx": "21:11",
+"fim": "21:49"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Campinas (SP)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "São Paulo (SP)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Vitória (ES)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Chapecó (SC)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Curitiba (PR)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Joinville (SC)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Londrina (PR)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Pelotas (RS)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "visível do começo ao fim",
+"ini": "21:34",
+"mx": "22:11",
+"fim": "22:49"
+}
+]
+},
+{
+"data": "11 de fevereiro de 2036, segunda-feira",
+"iso": "2036-02-11",
+"nome": "Eclipse total da Lua",
+"brasil": "Visível em todas as 50 cidades; em 49 delas a Lua nasce ou se põe durante o eclipse. Fase total de 1 h 14 min.",
+"maximo": "19:12 (Brasília)",
+"sol": false,
+"colunas": [
+"Início da fase parcial",
+"Máximo",
+"Fim da fase parcial"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "a Lua nasce às 18:29, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "a Lua nasce às 18:15, com o eclipse em andamento",
+"ini": "16:31",
+"mx": "18:12",
+"fim": "19:53"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "a Lua nasce às 18:16, com o eclipse em andamento",
+"ini": "15:31",
+"mx": "17:12",
+"fim": "18:53"
+},
+{
+"c": "Macapá (AP)",
+"como": "a Lua nasce às 18:38, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Manaus (AM)",
+"como": "a Lua nasce às 18:19, com o eclipse em andamento",
+"ini": "16:31",
+"mx": "18:12",
+"fim": "19:53"
+},
+{
+"c": "Marabá (PA)",
+"como": "a Lua nasce às 18:36, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Palmas (TO)",
+"como": "a Lua nasce às 18:37, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "a Lua nasce às 18:41, com o eclipse em andamento",
+"ini": "16:31",
+"mx": "18:12",
+"fim": "19:53"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "a Lua nasce às 17:58, com o eclipse em andamento",
+"ini": "15:31",
+"mx": "17:12",
+"fim": "18:53"
+},
+{
+"c": "Santarém (PA)",
+"como": "a Lua nasce às 18:56, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "a Lua nasce às 18:01, com o eclipse em andamento",
+"ini": "15:31",
+"mx": "17:12",
+"fim": "18:53"
+},
+{
+"c": "Aracaju (SE)",
+"como": "a Lua nasce às 17:52, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Barreiras (BA)",
+"como": "a Lua nasce às 18:26, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "visível do começo ao fim",
+"ini": "18:31",
+"mx": "20:12",
+"fim": "21:53"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "a Lua nasce às 17:50, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "a Lua nasce às 18:29, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "a Lua nasce às 17:38, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Maceió (AL)",
+"como": "a Lua nasce às 17:45, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Natal (RN)",
+"como": "a Lua nasce às 17:39, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Petrolina (PE)",
+"como": "a Lua nasce às 18:04, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Recife (PE)",
+"como": "a Lua nasce às 17:40, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Salvador (BA)",
+"como": "a Lua nasce às 18:00, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "São Luís (MA)",
+"como": "a Lua nasce às 18:13, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Teresina (PI)",
+"como": "a Lua nasce às 18:09, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "a Lua nasce às 18:12, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Brasília (DF)",
+"como": "a Lua nasce às 18:42, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "a Lua nasce às 18:15, com o eclipse em andamento",
+"ini": "16:31",
+"mx": "18:12",
+"fim": "19:53"
+},
+{
+"c": "Corumbá (MS)",
+"como": "a Lua nasce às 18:26, com o eclipse em andamento",
+"ini": "16:31",
+"mx": "18:12",
+"fim": "19:53"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "a Lua nasce às 18:15, com o eclipse em andamento",
+"ini": "16:31",
+"mx": "18:12",
+"fim": "19:53"
+},
+{
+"c": "Goiânia (GO)",
+"como": "a Lua nasce às 18:49, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Sinop (MT)",
+"como": "a Lua nasce às 18:09, com o eclipse em andamento",
+"ini": "16:31",
+"mx": "18:12",
+"fim": "19:53"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "a Lua nasce às 18:30, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Campinas (SP)",
+"como": "a Lua nasce às 18:47, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "a Lua nasce às 18:26, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "a Lua nasce às 19:04, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "a Lua nasce às 18:48, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "a Lua nasce às 18:30, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "São Paulo (SP)",
+"como": "a Lua nasce às 18:46, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "a Lua nasce às 18:47, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Vitória (ES)",
+"como": "a Lua nasce às 18:16, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Chapecó (SC)",
+"como": "a Lua nasce às 19:15, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Curitiba (PR)",
+"como": "a Lua nasce às 18:59, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "a Lua nasce às 18:59, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "a Lua nasce às 19:21, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Joinville (SC)",
+"como": "a Lua nasce às 18:58, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Londrina (PR)",
+"como": "a Lua nasce às 19:04, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Pelotas (RS)",
+"como": "a Lua nasce às 19:20, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "a Lua nasce às 19:13, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "a Lua nasce às 19:23, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "a Lua nasce às 19:37, com o eclipse em andamento",
+"ini": "17:31",
+"mx": "19:12",
+"fim": "20:53"
+}
+]
+},
+{
+"data": "6 de agosto de 2036, quarta-feira",
+"iso": "2036-08-07",
+"nome": "Eclipse total da Lua",
+"brasil": "Visível em todas as 50 cidades. Fase total de 1 h 35 min.",
+"maximo": "23:51 (Brasília)",
+"sol": false,
+"colunas": [
+"Início da fase parcial",
+"Máximo",
+"Fim da fase parcial"
+],
+"cidades": [
+{
+"c": "Belém (PA)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Boa Vista (RR)",
+"como": "visível do começo ao fim",
+"ini": "20:56",
+"mx": "22:51",
+"fim": "00:47 (07/08)"
+},
+{
+"c": "Cruzeiro do Sul (AC)",
+"como": "visível do começo ao fim",
+"ini": "19:56",
+"mx": "21:51",
+"fim": "23:47"
+},
+{
+"c": "Macapá (AP)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Manaus (AM)",
+"como": "visível do começo ao fim",
+"ini": "20:56",
+"mx": "22:51",
+"fim": "00:47 (07/08)"
+},
+{
+"c": "Marabá (PA)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Palmas (TO)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Porto Velho (RO)",
+"como": "visível do começo ao fim",
+"ini": "20:56",
+"mx": "22:51",
+"fim": "00:47 (07/08)"
+},
+{
+"c": "Rio Branco (AC)",
+"como": "visível do começo ao fim",
+"ini": "19:56",
+"mx": "21:51",
+"fim": "23:47"
+},
+{
+"c": "Santarém (PA)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Tabatinga (AM)",
+"como": "visível do começo ao fim",
+"ini": "19:56",
+"mx": "21:51",
+"fim": "23:47"
+},
+{
+"c": "Aracaju (SE)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Barreiras (BA)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Fernando de Noronha (PE)",
+"como": "visível do começo ao fim",
+"ini": "22:56 (06/08)",
+"mx": "00:51",
+"fim": "02:47"
+},
+{
+"c": "Fortaleza (CE)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Imperatriz (MA)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "João Pessoa (PB)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Maceió (AL)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Natal (RN)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Petrolina (PE)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Recife (PE)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Salvador (BA)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "São Luís (MA)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Teresina (PI)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Vitória da Conquista (BA)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Brasília (DF)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Campo Grande (MS)",
+"como": "visível do começo ao fim",
+"ini": "20:56",
+"mx": "22:51",
+"fim": "00:47 (07/08)"
+},
+{
+"c": "Corumbá (MS)",
+"como": "visível do começo ao fim",
+"ini": "20:56",
+"mx": "22:51",
+"fim": "00:47 (07/08)"
+},
+{
+"c": "Cuiabá (MT)",
+"como": "visível do começo ao fim",
+"ini": "20:56",
+"mx": "22:51",
+"fim": "00:47 (07/08)"
+},
+{
+"c": "Goiânia (GO)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Sinop (MT)",
+"como": "visível do começo ao fim",
+"ini": "20:56",
+"mx": "22:51",
+"fim": "00:47 (07/08)"
+},
+{
+"c": "Belo Horizonte (MG)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Campinas (SP)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Montes Claros (MG)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Presidente Prudente (SP)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Ribeirão Preto (SP)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Rio de Janeiro (RJ)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "São Paulo (SP)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Uberlândia (MG)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Vitória (ES)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Chapecó (SC)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Curitiba (PR)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Florianópolis (SC)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Foz do Iguaçu (PR)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Joinville (SC)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Londrina (PR)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Pelotas (RS)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Porto Alegre (RS)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Santa Maria (RS)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+},
+{
+"c": "Uruguaiana (RS)",
+"como": "visível do começo ao fim",
+"ini": "21:56",
+"mx": "23:51",
+"fim": "01:47 (07/08)"
+}
+]
+}
+]
+}

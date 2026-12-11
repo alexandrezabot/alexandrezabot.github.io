@@ -1,11 +1,14 @@
 ---
 title: "Eclipses vistos do Brasil, 2027 a 2036"
-description: "Os 46 eclipses do Sol e da Lua da próxima década, com o que se verá de cada uma de 50 cidades brasileiras, a que horas e com que aparência. Dois eclipses anulares cruzam o país, em 2028 no Amazonas e em 2034 no Rio Grande do Sul."
+description: "Próximos eclipses do Sol e da Lua no Brasil, de 2027 a 2036, com data, horário e visibilidade em 50 cidades. Anulares em 2028 no Amazonas e em 2034 no RS."
 date: 2026-12-11
-tipo: "Tabela interativa"
+tipo: "Tabela"
 sim: true
 sim_params: ""
 privado: false
+# publica a capa redimensionada, mas não o resumo_brasil.json, que só alimenta o shortcode
+build:
+  publishResources: false
 tags: ["eclipses", "eclipse solar", "eclipse lunar", "Lua", "Sol", "observação"]
 aulas:
   - curso: "Céu Adentro 1: Astronomia"
@@ -26,5 +29,11 @@ Escolha a cidade mais próxima de você. Cada cartão traz o tipo de eclipse, a 
 2. Compare o eclipse da Lua de 20 de fevereiro de 2027 visto de Porto Alegre e de Manaus. Os horários diferem em exatamente uma hora. De onde vem essa diferença, e o que de fato muda entre as duas cidades?
 3. Em 12 de setembro de 2034, Porto Alegre está dentro da faixa anular e Florianópolis fica fora dela. Compare a porcentagem do Sol coberta nas duas cidades. Uma diferença de dez pontos percentuais justifica uma viagem de 400 km?
 4. No eclipse total da Lua de 11 de fevereiro de 2036, veja a que horas a Lua nasce em Recife e em Porto Alegre. Por que em Porto Alegre ela já nasce totalmente eclipsada?
+
+## Quando é o próximo eclipse no Brasil?
+
+Estes são os eclipses da década que poderão ser vistos de pelo menos uma das 50 cidades da tabela, em ordem de data. Os horários estão na hora oficial de cada cidade. No eclipse da Lua, o máximo acontece no mesmo instante em todo o país, e por isso aparece também no horário de Brasília.
+
+{{< eclipses-brasil >}}
 
 Os eclipses, os tipos e as magnitudes vêm do catálogo de Fred Espenak para a NASA. As circunstâncias locais de cada cidade foram calculadas com as efemérides JPL DE421 e a biblioteca Skyfield, e conferidas com os valores publicados pela NASA. Os detalhes do método estão no fim da tabela.
