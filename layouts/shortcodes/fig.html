@@ -1,0 +1,8 @@
+{{- /* Figura do texto principal.
+       Uso: {{< fig src="figs/x.svg" w="1000" h="425" alt="..." legenda="..." >}} */ -}}
+<figure class="lab-fig">
+<img src="{{ .Get "src" }}" alt="{{ .Get "alt" }}" loading="lazy" decoding="async"{{ with .Get "w" }} width="{{ . }}"{{ end }}{{ with .Get "h" }} height="{{ . }}"{{ end }}>
+{{- with .Get "legenda" }}
+<figcaption>{{ . | markdownify }}</figcaption>
+{{- end }}
+</figure>

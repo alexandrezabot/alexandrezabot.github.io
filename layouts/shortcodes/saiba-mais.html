@@ -1,0 +1,27 @@
+{{- /* Caixa que se abre sob demanda. O conteúdo fica no HTML mesmo fechado,
+       e por isso é lido por buscadores. Sem JavaScript, abre pelo título.
+       Uso:
+       {{< saiba-mais id="dobsoniano" titulo="O que é uma montagem dobsoniana"
+           img="figs/x.svg" w="1000" h="349" alt="..." legenda="..." >}}
+       texto em markdown
+       {{< /saiba-mais >}} */ -}}
+{{- if not (.Page.Scratch.Get "saibamais") -}}
+{{- .Page.Scratch.Set "saibamais" true -}}
+<link rel="stylesheet" href="{{ "css/saiba-mais.css" | relURL }}">
+<script defer src="{{ "js/saiba-mais.js" | relURL }}"></script>
+{{- end }}
+<details class="saiba-mais" id="sm-{{ .Get "id" }}">
+<summary>{{ .Get "titulo" }}</summary>
+<div class="sm-corpo">
+{{- with .Get "img" }}
+<figure class="sm-fig">
+<img src="{{ . }}" alt="{{ $.Get "alt" }}" loading="lazy" decoding="async"{{ with $.Get "w" }} width="{{ . }}"{{ end }}{{ with $.Get "h" }} height="{{ . }}"{{ end }}>
+{{- with $.Get "legenda" }}
+<figcaption>{{ . | markdownify }}</figcaption>
+{{- end }}
+</figure>
+{{- end }}
+{{ .Inner | .Page.RenderString (dict "display" "block") }}
+<button type="button" class="sm-fechar">Fechar e voltar ao texto</button>
+</div>
+</details>
