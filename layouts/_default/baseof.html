@@ -6,7 +6,7 @@
 
   {{ $title := cond .IsHome (printf "%s — Astrofísica e Cosmologia" .Site.Title) (printf "%s | %s" .Title .Site.Title) }}
   {{ if and (eq .Section "laboratorio") .IsPage .Params.tipo }}
-    {{ $title = printf "%s · %s interativa | %s" .Title (lower .Params.tipo) .Site.Title }}
+    {{ $title = printf "%s · %s%s | %s" .Title (lower .Params.tipo) (cond (eq .Params.sim true) " interativa" "") .Site.Title }}
   {{ end }}
   {{ $description := cond .IsPage (partial "resumo.html" .) .Description | default .Site.Params.description }}
   {{ $image := .Site.Params.ogImage | absURL }}
