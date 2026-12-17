@@ -1,0 +1,15 @@
+{{- /* Perguntas frequentes lidas do front matter (faq: lista de {p, r}).
+       Gera o texto visível e o JSON-LD FAQPage com o mesmo conteúdo. */ -}}
+{{- with .Page.Params.faq }}
+<div class="faq">
+{{- range . }}
+<h3>{{ .p }}</h3>
+{{ .r | $.Page.RenderString (dict "display" "block") }}
+{{- end }}
+</div>
+{{- $itens := slice }}
+{{- range . }}
+{{- $itens = $itens | append (dict "@type" "Question" "name" .p "acceptedAnswer" (dict "@type" "Answer" "text" (.r | markdownify | plainify))) }}
+{{- end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $itens | jsonify | safeJS }}</script>
+{{- end }}

@@ -1,10 +1,20 @@
 {{- /* Perguntas frequentes lidas do front matter (faq: lista de {p, r}).
-       Gera o texto visível e o JSON-LD FAQPage com o mesmo conteúdo. */ -}}
+       Cada pergunta é uma caixa que abre ao clicar; a resposta fica no HTML
+       mesmo fechada. Gera também o JSON-LD FAQPage com o mesmo conteúdo. */ -}}
 {{- with .Page.Params.faq }}
+{{- if not ($.Page.Scratch.Get "saibamais") -}}
+{{- $.Page.Scratch.Set "saibamais" true -}}
+<link rel="stylesheet" href="{{ "css/saiba-mais.css" | relURL }}">
+<script defer src="{{ "js/saiba-mais.js" | relURL }}"></script>
+{{- end }}
 <div class="faq">
 {{- range . }}
-<h3>{{ .p }}</h3>
+<details class="faq-item">
+<summary><h3>{{ .p }}</h3></summary>
+<div class="faq-resposta">
 {{ .r | $.Page.RenderString (dict "display" "block") }}
+</div>
+</details>
 {{- end }}
 </div>
 {{- $itens := slice }}
