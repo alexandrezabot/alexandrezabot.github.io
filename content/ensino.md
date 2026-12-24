@@ -1,6 +1,6 @@
 ---
 title: "Ensino de Astrofísica"
-description: "Ensino astrofísica desde a graduação. Comecei em observações de praça pública, segui em sala de aula, e desde 2018 trabalho também com cursos online."
+description: "Cursos abertos e gratuitos de Astrofísica no YouTube, pela UFSC, e imersões e mentorias online sem matemática, com o Prof. Alexandre Zabot."
 url: "/ensino"
 ---
 ## Trajetória
@@ -21,11 +21,29 @@ Ensino astrofísica desde a graduação. Comecei em observações de praça púb
 ---
 ## Atuação
 
-Meu trabalho de ensino se organiza hoje em dois caminhos paralelos:
+Meu trabalho de ensino se organiza hoje em dois caminhos paralelos. Os cursos abertos são gratuitos e fazem parte de um programa de extensão da UFSC. As imersões e as mentorias são feitas em turmas fechadas, com inscrição.
 
-- **Cursos abertos no YouTube.** Aulas gratuitas, em formato de curso, transmitidas duas vezes por semana no canal Astrofísica para Todos. Hoje somam mais de 50 mil alunos inscritos. Há cursos introdutórios sem matemática, cursos intermediários que exploram conceitos mais complexos mas também sem matemática, e cursos avançados com formalismo matemático completo.
+### Cursos abertos no YouTube
 
-- **Imersões e Mentorias.** Eventos online em turma fechada, com inscrição, voltados a quem quer ir mais fundo nos conceitos sem precisar de matemática. Valorizam a interação direta aluno-professor. Imersões são dias inteiros sobre um tema específico de astrofísica ou cosmologia, com atualização sobre o que está acontecendo agora na área. Mentorias são trimestres de aulas semanais sobre um pilar conceitual: relatividade, cosmologia, física quântica, partículas. Em ambos, o foco é apresentar os conceitos a partir das observações, sem cálculo.
+O programa se chama [Astrofísica para Todos](https://astrofisica.ufsc.br/). Dou as aulas ao vivo no YouTube, duas vezes por semana, e elas ficam gravadas. Hoje os cursos somam mais de 50 mil alunos inscritos.
+
+Quem está começando pode fazer o Céu Adentro, que não tem pré-requisitos nem matemática. Os cursos intermediários também não usam matemática, mas exploram conceitos mais complexos de Astrofísica, Astrofísica Planetária, Física Quântica e Física de Partículas. Os avançados são os de Relatividade e Cosmologia, com formalismo matemático completo, e por isso pedem Cálculo e Física no nível de uma graduação em ciências exatas.
+
+Para assistir às aulas não é preciso se inscrever. A inscrição serve para quem quer fazer as avaliações e receber o certificado da UFSC. As aulas, o material de cada curso e as regras do certificado estão em [astrofisica.ufsc.br](https://astrofisica.ufsc.br/).
+
+### Imersões
+
+Uma imersão é um dia inteiro de aulas online sobre um tema específico de Astrofísica ou Cosmologia, com atualização sobre o que está acontecendo agora na área. É voltada a quem quer ir mais fundo nos conceitos sem precisar de matemática. Apresento os conceitos a partir das observações, e as poucas equações que aparecem nunca são deduzidas.
+
+A mais recente foi *Via Láctea, uma biografia*, em 14 de novembro de 2026. Dei quatro aulas ao vivo pelo YouTube, com link exclusivo para os inscritos, e depois de cada uma reservei 30 minutos para responder às perguntas da turma. A gravação fica na plataforma, com acesso ilimitado para quem se inscreveu, junto com os slides, um ebook com exercícios comentados e os artigos científicos em que as aulas se basearam. Há também um certificado de 10 horas. A gravação não é vendida depois do evento.
+
+### Mentorias
+
+Uma mentoria é um trimestre de aulas semanais, também online, sobre um pilar conceitual, como Relatividade, Cosmologia, Física Quântica ou Partículas. Assim como nas imersões, apresento os conceitos a partir das observações, sem cálculo, e valorizo a interação direta com os alunos. As aulas são ao vivo pelo Google Meet e depois ficam disponíveis em uma plataforma própria. Há também um certificado de 30 horas.
+
+### Próximas turmas
+
+Cada turma tem uma página própria, com o programa, as datas e a inscrição, que fica no ar somente enquanto as inscrições estão abertas. Para saber da próxima, acompanhe o meu boletim semanal, [Astrofísica de A a Z](/az/), que é gratuito. Se preferir perguntar diretamente, [escreva para mim](/contato/).
 
 
 ---
