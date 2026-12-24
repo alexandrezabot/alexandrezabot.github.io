@@ -1,0 +1,90 @@
+{{- /* Dados estruturados (JSON-LD) da página inicial: quem é o professor, o site,
+       o projeto da UFSC, os livros e os boletins. Só fatos já publicados no site.
+       Os livros vêm de content/livros/, então um livro novo entra sozinho. */ -}}
+{{- $base := site.BaseURL -}}
+{{- $eu := printf "%s#alexandre-zabot" $base -}}
+{{- $ufsc := printf "%s#ufsc" $base -}}
+{{- $projeto := printf "%s#astrofisica-para-todos" $base -}}
+{{- $refEu := dict "@id" $eu -}}
+{{- $g := slice
+  (dict
+    "@type" "WebSite"
+    "@id" (printf "%s#site" $base)
+    "url" $base
+    "name" site.Title
+    "alternateName" "Prof. Alexandre Zabot"
+    "description" .Description
+    "inLanguage" "pt-BR"
+    "publisher" $refEu)
+  (dict
+    "@type" "Person"
+    "@id" $eu
+    "name" "Alexandre Zabot"
+    "alternateName" "Prof. Zabot"
+    "honorificPrefix" "Prof. Dr."
+    "description" "Doutor em Astrofísica e professor da UFSC, em Joinville. Autor de livros de Astrofísica e Cosmologia e fundador do projeto Astrofísica para Todos."
+    "jobTitle" "Professor universitário"
+    "url" (printf "%ssobre/" $base)
+    "image" (printf "%simages/sobre/eu-2026.jpg" $base)
+    "worksFor" (dict "@id" $ufsc)
+    "alumniOf" (dict "@id" $ufsc)
+    "knowsAbout" (slice "Astrofísica" "Cosmologia" "Física" "Matemática aplicada")
+    "sameAs" (slice "https://www.youtube.com/@Astrof%C3%ADsicaparaTodos" "https://alexandrezabot.blogspot.com/"))
+  (dict
+    "@type" "CollegeOrUniversity"
+    "@id" $ufsc
+    "name" "Universidade Federal de Santa Catarina"
+    "alternateName" "UFSC"
+    "url" "https://ufsc.br/")
+  (dict
+    "@type" "Organization"
+    "@id" $projeto
+    "name" "Astrofísica para Todos"
+    "description" "Projeto da UFSC com cursos abertos e gratuitos de Astrofísica no YouTube."
+    "url" "https://astrofisica.ufsc.br/"
+    "founder" $refEu
+    "parentOrganization" (dict "@id" $ufsc)
+    "sameAs" "https://www.youtube.com/@Astrof%C3%ADsicaparaTodos")
+  (dict
+    "@type" "Periodical"
+    "@id" (printf "%saz/#boletim" $base)
+    "name" "Astrofísica de A a Z"
+    "description" "Boletim semanal e gratuito por email sobre Astrofísica e Cosmologia."
+    "url" (printf "%saz/" $base)
+    "inLanguage" "pt-BR"
+    "isAccessibleForFree" true
+    "author" $refEu)
+  (dict
+    "@type" "Periodical"
+    "@id" "https://unum.profzabot.com.br/#boletim"
+    "name" "Boletim Unum"
+    "description" "Textos sobre a relação entre o conhecimento científico e a doutrina católica."
+    "url" "https://unum.profzabot.com.br/"
+    "inLanguage" "pt-BR"
+    "author" $refEu)
+-}}
+{{- with site.GetPage "/livros" -}}
+  {{- range .Pages.ByParam "ano" -}}
+    {{- $autores := slice -}}
+    {{- range .Params.autores -}}
+      {{- if eq . "Alexandre Zabot" -}}
+        {{- $autores = $autores | append $refEu -}}
+      {{- else -}}
+        {{- $autores = $autores | append (dict "@type" "Person" "name" .) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $l := dict
+      "@type" "Book"
+      "@id" (printf "%s#livro" .Permalink)
+      "name" (.Params.titulo_completo | default .Title)
+      "url" .Permalink
+      "author" $autores
+      "isbn" .Params.isbn
+      "datePublished" (printf "%v" .Params.ano)
+      "inLanguage" "pt-BR"
+      "publisher" (dict "@type" "Organization" "name" .Params.editora) -}}
+    {{- with .Params.premio -}}{{- $l = merge $l (dict "award" .) -}}{{- end -}}
+    {{- $g = $g | append $l -}}
+  {{- end -}}
+{{- end -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $g | jsonify | safeJS }}</script>
